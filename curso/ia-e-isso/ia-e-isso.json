@@ -1,0 +1,2218 @@
+{
+  "id": "ia_e_isso",
+  "title": {
+    "pt": "I.A É ISSO",
+    "en": "A.I. Is Just That",
+    "es": "I.A. Es Eso",
+    "fr": "L'I.A., C'est Ça",
+    "it": "L'I.A. È Tutto Qui"
+  },
+  "description": {
+    "pt": "Entenda de forma simples e sem matemática complicada como a inteligência artificial realmente funciona por dentro, desde um neurônio do cérebro humano até os modelos que escrevem textos, baseando-se na aula do vídeo I.A É ISSO.",
+    "en": "Understand in a simple way, without complicated math, how artificial intelligence really works under the hood, from a neuron in the human brain to models that write text, based on the video lesson I.A É ISSO.",
+    "es": "Entiende de forma sencilla y sin matemáticas complicadas cómo funciona realmente la inteligencia artificial por dentro, desde una neurona del cerebro humano hasta los modelos que escriben textos, basado en la clase del video I.A É ISSO.",
+    "fr": "Comprenez simplement et sans mathématiques compliquées comment fonctionne vraiment l'intelligence artificielle de l'intérieur, d'un neurone du cerveau humain jusqu'aux modèles qui rédigent des textes, à partir du cours vidéo I.A É ISSO.",
+    "it": "Capisci in modo semplice e senza matematica complicata come funziona davvero l'intelligenza artificiale dall'interno, da un neurone del cervello umano fino ai modelli che scrivono testi, basato sulla lezione video I.A É ISSO."
+  },
+  "level": "Iniciante",
+  "duration": "2 horas",
+  "lessons": [
+    {
+      "id": "aula_1",
+      "title": {
+        "pt": "1. O que é inteligência e do que o cérebro é feito",
+        "en": "1. What intelligence is and what the brain is made of",
+        "es": "1. Qué es la inteligencia y de qué está hecho el cerebro",
+        "fr": "1. Qu'est-ce que l'intelligence et de quoi est fait le cerveau",
+        "it": "1. Cos'è l'intelligenza e di cosa è fatto il cervello"
+      },
+      "summary": {
+        "pt": "Descubra o que significa ser inteligente na prática e conheça os neurônios, as pequenas peças que formam o nosso cérebro.",
+        "en": "Discover what it means to be intelligent in practice and meet neurons, the tiny pieces that make up our brain.",
+        "es": "Descubre qué significa ser inteligente en la práctica y conoce las neuronas, las pequeñas piezas que forman nuestro cerebro.",
+        "fr": "Découvrez ce que signifie être intelligent en pratique et faites connaissance avec les neurones, les petites pièces qui composent notre cerveau.",
+        "it": "Scopri cosa significa essere intelligenti in pratica e conosci i neuroni, i piccoli elementi che formano il nostro cervello."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Quando ouvimos falar em inteligência artificial, parece algo mágico ou misterioso demais para gente comum entender. A verdade é bem mais simples: para compreender como uma máquina aprende, basta começar olhando para algo que já funciona dentro da nossa cabeça todos os dias."
+          },
+          {
+            "type": "paragraph",
+            "text": "De maneira bem direta, inteligência é a capacidade de perceber o que está acontecendo ao redor, juntar informações, aprender com as experiências e tomar uma decisão útil. Isso vale para atravessar a rua, reconhecer o rosto de um amigo ou decidir o que preparar para o jantar."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dentro do cérebro humano existem bilhões de células muito pequenas chamadas neurônios. Sozinho, um neurônio faz pouquíssima coisa. O poder real surge porque cada um deles se conecta com milhares de outros, formando uma rede gigante que conversa o tempo inteiro por meio de sinais elétricos e químicos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pense em uma cidade inteira trocando mensagens rápidas por telefone. Uma pessoa sozinha não resolve tudo, mas milhões de pessoas conectadas conseguem organizar o trânsito, o comércio e a vida cotidiana. É exatamente essa lógica de trabalho em equipe que inspirou a inteligência artificial."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, assista aos trechos de 00:00 a 04:29 (Abertura, O que é inteligência e Do que o cérebro é feito)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Você não precisa decorar nomes científicos. Guarde apenas esta ideia: inteligência artificial não é um cérebro de ferro mágico, mas sim uma imitação simplificada de como muitos pequenos pontos trocam informações juntos."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "When we hear about artificial intelligence, it sounds like something magical or too mysterious for everyday people to understand. The truth is much simpler: to understand how a machine learns, we just need to start by looking at something that already works inside our heads every day."
+          },
+          {
+            "type": "paragraph",
+            "text": "Put simply, intelligence is the ability to notice what is happening around you, gather information, learn from experience, and make a useful decision. This applies to crossing the street, recognizing a friend's face, or deciding what to cook for dinner."
+          },
+          {
+            "type": "paragraph",
+            "text": "Inside the human brain there are billions of very tiny cells called neurons. Alone, a single neuron does very little. Real power appears because each one connects to thousands of others, forming a giant network that talks nonstop through electrical and chemical signals."
+          },
+          {
+            "type": "paragraph",
+            "text": "Picture an entire city exchanging quick messages by phone. One person alone cannot run everything, but millions of connected people can organize traffic, shops, and daily life. That exact teamwork idea inspired artificial intelligence."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, watch the sections from 00:00 to 04:29 (Opening, What is intelligence, and What the brain is made of)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "You do not need to memorize scientific names. Just keep this idea in mind: artificial intelligence is not a magical iron brain, but a simplified imitation of how many small units exchange information together."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Cuando oímos hablar de inteligencia artificial, parece algo mágico o demasiado misterioso para que una persona común lo entienda. La verdad es mucho más simple: para comprender cómo aprende una máquina, basta empezar mirando algo que ya funciona dentro de nuestra cabeza todos los días."
+          },
+          {
+            "type": "paragraph",
+            "text": "De manera directa, la inteligencia es la capacidad de percibir lo que ocurre alrededor, reunir información, aprender de las experiencias y tomar una decisión útil. Esto vale para cruzar la calle, reconocer el rostro de un amigo o decidir qué preparar para la cena."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dentro del cerebro humano hay miles de millones de células muy pequeñas llamadas neuronas. Por sí sola, una neurona hace muy poco. El poder real aparece porque cada una se conecta con miles de otras, formando una red gigante que conversa todo el tiempo mediante señales eléctricas y químicas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Piensa en una ciudad entera intercambiando mensajes rápidos por teléfono. Una persona sola no resuelve todo, pero millones de personas conectadas logran organizar el tránsito, el comercio y la vida cotidiana. Es exactamente esa lógica de trabajo en equipo la que inspiró la inteligencia artificial."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, mira los tramos de 00:00 a 04:29 (Apertura, Qué es la inteligencia y De qué está hecho el cerebro)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "No necesitas memorizar nombres científicos. Guarda solo esta idea: la inteligencia artificial no es un cerebro de hierro mágico, sino una imitación simplificada de cómo muchos pequeños puntos intercambian información juntos."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Quand on entend parler d'intelligence artificielle, cela semble magique ou trop mystérieux pour des gens ordinaires. La vérité est bien plus simple : pour comprendre comment une machine apprend, il suffit de commencer par observer ce qui fonctionne déjà dans notre tête chaque jour."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dit simplement, l'intelligence est la capacité de percevoir ce qui se passe autour de soi, de rassembler des informations, d'apprendre de ses expériences et de prendre une décision utile. Cela vaut pour traverser la rue, reconnaître le visage d'un ami ou décider quoi préparer pour le dîner."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans le cerveau humain se trouvent des milliards de toutes petites cellules appelées neurones. Seul, un neurone ne fait presque rien. Le vrai pouvoir apparaît parce que chacun est relié à des milliers d'autres, formant un immense réseau qui échange sans cesse par des signaux électriques et chimiques."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imaginez une ville entière qui s'envoie des messages rapides par téléphone. Une personne seule ne gère pas tout, mais des millions de personnes connectées organisent la circulation, les commerces et la vie quotidienne. C'est exactement cette logique de travail d'équipe qui a inspiré l'intelligence artificielle."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, regardez les passages de 00:00 à 04:29 (Ouverture, Qu'est-ce que l'intelligence et De quoi est fait le cerveau)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Inutile de mémoriser des noms scientifiques. Gardez simplement cette idée : l'intelligence artificielle n'est pas un cerveau de fer magique, mais une imitation simplifiée de nombreux petits points qui échangent des informations ensemble."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Quando sentiamo parlare di intelligenza artificiale, sembra qualcosa di magico o troppo misterioso per essere capito da persone comuni. La verità è molto più semplice: per capire come impara una macchina, basta iniziare guardando ciò che funziona già nella nostra testa ogni giorno."
+          },
+          {
+            "type": "paragraph",
+            "text": "In modo diretto, l'intelligenza è la capacità di percepire ciò che accade intorno, raccogliere informazioni, imparare dalle esperienze e prendere una decisione utile. Vale per attraversare la strada, riconoscere il volto di un amico o decidere cosa cucinare per cena."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dentro il cervello umano ci sono miliardi di cellule piccolissime chiamate neuroni. Da solo, un neurone fa pochissimo. Il vero potere nasce perché ognuno si collega a migliaia di altri, formando una rete enorme che dialoga di continuo attraverso segnali elettrici e chimici."
+          },
+          {
+            "type": "paragraph",
+            "text": "Immagina un'intera città che si scambia messaggi rapidi al telefono. Una persona da sola non risolve tutto, ma milioni di persone collegate organizzano il traffico, i negozi e la vita quotidiana. È proprio questa logica di lavoro di squadra ad aver ispirato l'intelligenza artificiale."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, guarda le parti da 00:00 a 04:29 (Apertura, Cos'è l'intelligenza e Di cosa è fatto il cervello)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Non serve memorizzare nomi scientifici. Ricorda solo questa idea: l'intelligenza artificiale non è un cervello di ferro magico, ma un'imitazione semplificata di tanti piccoli punti che si scambiano informazioni insieme."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "De onde vem a grande capacidade do cérebro humano de pensar, lembrar e decidir?",
+          "en": "Where does the human brain's great ability to think, remember, and decide come from?",
+          "es": "¿De dónde proviene la gran capacidad del cerebro humano para pensar, recordar y decidir?",
+          "fr": "D'où vient la grande capacité du cerveau humain à penser, se souvenir et décider ?",
+          "it": "Da dove nasce la grande capacità del cervello umano di pensare, ricordare e decidere?"
+        },
+        "options": {
+          "pt": [
+            "De bilhões de neurônios simples conectados em uma rede trocando sinais",
+            "De um único neurônio muito grande que controla todo o corpo sozinho",
+            "Apenas da velocidade com que nossos olhos piscam ao olhar para objetos",
+            "De regras fixas gravadas antes do nascimento que nunca mudam"
+          ],
+          "en": [
+            "From billions of simple neurons connected in a network exchanging signals",
+            "From a single very large neuron that controls the whole body alone",
+            "Only from how fast our eyes blink when looking at objects",
+            "From fixed rules written before birth that never change"
+          ],
+          "es": [
+            "De miles de millones de neuronas simples conectadas en una red intercambiando señales",
+            "De una única neurona muy grande que controla todo el cuerpo sola",
+            "Solo de la velocidad con la que parpadeamos al mirar objetos",
+            "De reglas fijas grabadas antes del nacimiento que nunca cambian"
+          ],
+          "fr": [
+            "De milliards de neurones simples connectés en réseau qui échangent des signaux",
+            "D'un seul très grand neurone qui contrôle tout le corps à lui seul",
+            "Uniquement de la vitesse à laquelle nos yeux clignent devant des objets",
+            "De règles fixes gravées avant la naissance qui ne changent jamais"
+          ],
+          "it": [
+            "Da miliardi di neuroni semplici collegati in una rete che scambiano segnali",
+            "Da un unico neurone molto grande che controlla da solo tutto il corpo",
+            "Solo dalla velocità con cui battiamo le palpebre guardando gli oggetti",
+            "Da regole fisse scritte prima della nascita che non cambiano mai"
+          ]
+        },
+        "correctAnswerIndex": 0,
+        "explanation": {
+          "pt": "Um neurônio isolado faz algo bem simples. A inteligência do cérebro nasce da conexão de bilhões deles trabalhando juntos em rede e trocando sinais constantemente.",
+          "en": "A single neuron does something very simple. The brain's intelligence comes from billions of them working together in a network and constantly exchanging signals.",
+          "es": "Una neurona aislada hace algo muy simple. La inteligencia del cerebro nace de la conexión de miles de millones trabajando juntas en red e intercambiando señales constantemente.",
+          "fr": "Un neurone isolé fait quelque chose de très simple. L'intelligence du cerveau naît de milliards d'entre eux travaillant ensemble en réseau et échangeant des signaux en permanence.",
+          "it": "Un singolo neurone fa qualcosa di molto semplice. L'intelligenza del cervello nasce da miliardi di neuroni che lavorano insieme in rete scambiandosi segnali di continuo."
+        }
+      },
+      "order": 1
+    },
+    {
+      "id": "aula_2",
+      "title": {
+        "pt": "2. Como um neurônio decide e como o cérebro aprende",
+        "en": "2. How a neuron decides and how the brain learns",
+        "es": "2. Cómo decide una neurona y cómo aprende el cerebro",
+        "fr": "2. Comment un neurone décide et comment le cerveau apprend",
+        "it": "2. Come decide un neurone e come impara il cervello"
+      },
+      "summary": {
+        "pt": "Entenda como cada neurônio junta sinais antes de disparar e como o cérebro melhora fortalecendo as conexões mais úteis.",
+        "en": "Understand how each neuron adds up signals before firing and how the brain improves by strengthening the most useful connections.",
+        "es": "Entiende cómo cada neurona suma señales antes de activarse y cómo el cerebro mejora fortaleciendo las conexiones más útiles.",
+        "fr": "Comprenez comment chaque neurone additionne des signaux avant de s'activer et comment le cerveau s'améliore en renforçant les connexions les plus utiles.",
+        "it": "Capisci come ogni neurone somma i segnali prima di attivarsi e come il cervello migliora rafforzando le connessioni più utili."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Cada neurônio do cérebro recebe vários recados ao mesmo tempo vindos de outros neurônios vizinhos. Alguns desses recados funcionam como um incentivo para agir, enquanto outros funcionam como um pedido para esperar e ficar em silêncio."
+          },
+          {
+            "type": "paragraph",
+            "text": "O neurônio soma todos esses sinais recebidos. Se a soma for fraca, ele não faz nada. Mas, quando o total ultrapassa um certo limite, ele dispara e passa o sinal adiante para os próximos neurônios da fila."
+          },
+          {
+            "type": "paragraph",
+            "text": "E como acontece o aprendizado? Quando repetimos uma atividade ou acertamos uma situação, as conexões entre os neurônios que participaram daquela resposta ficam mais fortes. Já as conexões pouco usadas ou que levam a caminhos ruins vão ficando mais fracas com o tempo."
+          },
+          {
+            "type": "paragraph",
+            "text": "É muito parecido com um caminho de terra no campo. Quanto mais pessoas passam por uma trilha, mais larga e fácil de andar ela fica. A trilha que ninguém usa acaba coberta pelo mato. Aprender, no fundo, é ajustar a força dessas conexões."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, acompanhe os capítulos de 04:29 a 09:12 (Como um neurônio decide e Como o cérebro aprende)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Guarde a palavra-chave conexão: tanto no cérebro quanto na inteligência artificial, aprender significa mudar a importância de cada ligação até acertar melhor."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Every neuron in the brain receives several messages at the same time from neighboring neurons. Some messages act as encouragement to act, while others act as a request to wait and stay quiet."
+          },
+          {
+            "type": "paragraph",
+            "text": "The neuron adds up all those incoming signals. If the sum is weak, it does nothing. But when the total crosses a certain threshold, it fires and sends the signal forward to the next neurons in line."
+          },
+          {
+            "type": "paragraph",
+            "text": "And how does learning happen? When we repeat an activity or get a situation right, the connections between the neurons involved in that answer grow stronger. Connections that are rarely used or lead to poor results grow weaker over time."
+          },
+          {
+            "type": "paragraph",
+            "text": "It is very similar to a dirt trail in the countryside. The more people walk along a path, the wider and easier it becomes to follow. A trail nobody uses gets covered by grass. Learning, at its core, is adjusting the strength of those connections."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, follow the chapters from 04:29 to 09:12 (How a neuron decides and How the brain learns)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Remember the keyword connection: both in the brain and in artificial intelligence, learning means changing the importance of each link until the answers get better."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Cada neurona del cerebro recibe varios recados al mismo tiempo procedentes de neuronas vecinas. Algunos funcionan como un impulso para actuar, mientras que otros funcionan como un pedido para esperar y guardar silencio."
+          },
+          {
+            "type": "paragraph",
+            "text": "La neurona suma todas esas señales recibidas. Si la suma es débil, no hace nada. Pero cuando el total supera cierto límite, se dispara y pasa la señal hacia las siguientes neuronas de la fila."
+          },
+          {
+            "type": "paragraph",
+            "text": "¿Y cómo ocurre el aprendizaje? Cuando repetimos una actividad o acertamos una situación, las conexiones entre las neuronas que participaron en esa respuesta se vuelven más fuertes. Las conexiones poco usadas o que llevan a malos caminos se vuelven más débiles con el tiempo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Es muy parecido a un sendero de tierra en el campo. Cuantas más personas pasan por un camino, más ancho y fácil de recorrer se vuelve. El sendero que nadie usa termina cubierto por la maleza. Aprender, en el fondo, es ajustar la fuerza de esas conexiones."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, sigue los capítulos de 04:29 a 09:12 (Cómo decide una neurona y Cómo aprende el cerebro)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Guarda la palabra clave conexión: tanto en el cerebro como en la inteligencia artificial, aprender significa cambiar la importancia de cada enlace hasta acertar mejor."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Chaque neurone du cerveau reçoit plusieurs messages en même temps de la part des neurones voisins. Certains encouragent à agir, tandis que d'autres demandent d'attendre et de rester silencieux."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le neurone additionne tous ces signaux reçus. Si la somme est faible, il ne fait rien. Mais lorsque le total dépasse un certain seuil, il s'active et transmet le signal aux neurones suivants."
+          },
+          {
+            "type": "paragraph",
+            "text": "Et comment se produit l'apprentissage ? Quand nous répétons une activité ou réussissons une situation, les connexions entre les neurones impliqués dans cette réponse deviennent plus fortes. Celles qui sont peu utilisées ou mènent à de mauvaises pistes s'affaiblissent avec le temps."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cela ressemble beaucoup à un sentier de terre à la campagne. Plus les gens empruntent un chemin, plus il devient large et facile à suivre. Le sentier que personne n'utilise finit recouvert par les herbes. Apprendre, au fond, c'est ajuster la force de ces connexions."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, suivez les chapitres de 04:29 à 09:12 (Comment un neurone décide et Comment le cerveau apprend)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Retenez le mot-clé connexion : dans le cerveau comme dans l'intelligence artificielle, apprendre signifie modifier l'importance de chaque lien jusqu'à mieux répondre."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Ogni neurone del cervello riceve diversi messaggi contemporaneamente dai neuroni vicini. Alcuni spingono ad agire, mentre altri chiedono di aspettare e restare in silenzio."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il neurone somma tutti questi segnali ricevuti. Se la somma è debole, non fa nulla. Ma quando il totale supera una certa soglia, si attiva e passa il segnale ai neuroni successivi."
+          },
+          {
+            "type": "paragraph",
+            "text": "E come avviene l'apprendimento? Quando ripetiamo un'attività o indoviniamo una situazione, le connessioni tra i neuroni coinvolti in quella risposta diventano più forti. Quelle poco usate o che portano a strade sbagliate si indeboliscono nel tempo."
+          },
+          {
+            "type": "paragraph",
+            "text": "È molto simile a un sentiero sterrato in campagna. Più persone passano su una traccia, più diventa larga e facile da percorrere. Il sentiero che nessuno usa finisce coperto dall'erba. Imparare, in fondo, significa regolare la forza di queste connessioni."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, segui i capitoli da 04:29 a 09:12 (Come decide un neurone e Come impara il cervello)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Ricorda la parola chiave connessione: sia nel cervello sia nell'intelligenza artificiale, imparare significa cambiare l'importanza di ogni legame finché non si sbaglia meno."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "O que acontece no cérebro quando aprendemos algo novo com a prática?",
+          "en": "What happens in the brain when we learn something new through practice?",
+          "es": "¿Qué ocurre en el cerebro cuando aprendemos algo nuevo con la práctica?",
+          "fr": "Que se passe-t-il dans le cerveau lorsque nous apprenons quelque chose de nouveau par la pratique ?",
+          "it": "Cosa succede nel cervello quando impariamo qualcosa di nuovo con la pratica?"
+        },
+        "options": {
+          "pt": [
+            "O cérebro apaga todos os neurônios antigos e cria um cérebro novo",
+            "Todos os sinais passam a ter exatamente a mesma força para sempre",
+            "As conexões mais úteis ficam mais fortes e as menos usadas ficam mais fracas",
+            "Cada neurônio deixa de ouvir seus vizinhos para trabalhar isolado"
+          ],
+          "en": [
+            "The brain erases all old neurons and creates a brand new brain",
+            "All signals take on the exact same strength forever",
+            "The most useful connections grow stronger and the least used grow weaker",
+            "Each neuron stops listening to its neighbors to work alone"
+          ],
+          "es": [
+            "El cerebro borra todas las neuronas antiguas y crea un cerebro nuevo",
+            "Todas las señales pasan a tener exactamente la misma fuerza para siempre",
+            "Las conexiones más útiles se vuelven más fuertes y las menos usadas más débiles",
+            "Cada neurona deja de escuchar a sus vecinas para trabajar aislada"
+          ],
+          "fr": [
+            "Le cerveau efface tous les anciens neurones et en crée un tout neuf",
+            "Tous les signaux prennent exactement la même force pour toujours",
+            "Les connexions les plus utiles deviennent plus fortes et les moins utilisées plus faibles",
+            "Chaque neurone cesse d'écouter ses voisins pour travailler seul"
+          ],
+          "it": [
+            "Il cervello cancella tutti i vecchi neuroni e crea un cervello nuovo",
+            "Tutti i segnali assumono esattamente la stessa forza per sempre",
+            "Le connessioni più utili diventano più forti e quelle meno usate più deboli",
+            "Ogni neurone smette di ascoltare i vicini per lavorare isolato"
+          ]
+        },
+        "correctAnswerIndex": 2,
+        "explanation": {
+          "pt": "O aprendizado acontece pelo ajuste das conexões: caminhos usados com sucesso ficam fortalecidos, enquanto caminhos que não ajudam perdem força.",
+          "en": "Learning happens by adjusting connections: paths used successfully get stronger, while paths that do not help lose strength.",
+          "es": "El aprendizaje ocurre mediante el ajuste de las conexiones: los caminos usados con éxito se fortalecen, mientras que los caminos que no ayudan pierden fuerza.",
+          "fr": "L'apprentissage passe par l'ajustement des connexions : les chemins utilisés avec succès se renforcent, tandis que ceux qui n'aident pas perdent de la force.",
+          "it": "L'apprendimento avviene regolando le connessioni: le strade usate con successo si rafforzano, mentre quelle che non aiutano perdono forza."
+        }
+      },
+      "order": 2
+    },
+    {
+      "id": "aula_3",
+      "title": {
+        "pt": "3. O neurônio vira matemática: o exemplo do guarda-chuva",
+        "en": "3. The neuron becomes math: the umbrella example",
+        "es": "3. La neurona se vuelve matemática: el ejemplo del paraguas",
+        "fr": "3. Le neurone devient mathématique : l'exemple du parapluie",
+        "it": "3. Il neurone diventa matematica: l'esempio dell'ombrello"
+      },
+      "summary": {
+        "pt": "Veja como um computador representa um neurônio usando pesos simples para decidir se você deve ou não levar o guarda-chuva.",
+        "en": "See how a computer represents a neuron using simple weights to decide whether or not you should bring an umbrella.",
+        "es": "Mira cómo una computadora representa una neurona usando pesos simples para decidir si debes llevar o no el paraguas.",
+        "fr": "Voyez comment un ordinateur représente un neurone avec des poids simples pour décider si vous devez prendre un parapluie ou non.",
+        "it": "Scopri come un computer rappresenta un neurone usando pesi semplici per decidere se portare o meno l'ombrello."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Um computador não tem células vivas, então os cientistas criaram uma versão matemática bem simples do neurônio biológico. O papel dele continua o mesmo: receber algumas pistas, dar um peso diferente para cada uma delas e decidir uma resposta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagine que você está saindo de casa e quer decidir se leva o guarda-chuva. Você observa três pistas: o céu está cheio de nuvens escuras? A previsão do tempo falou em chuva? Você vai voltar tarde da noite?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nem todas as pistas têm a mesma importância. A previsão de chuva pesa mais do que apenas sair sem casaco. Um neurônio artificial faz exatamente isso: multiplica cada pista pela sua importância (chamada de peso), soma tudo e compara com um limite de decisão."
+          },
+          {
+            "type": "paragraph",
+            "text": "Se a soma passar do limite, a resposta é sim, leve o guarda-chuva. Se não passar, a resposta é não, deixe em casa. Mesmo sem nenhuma fórmula assustadora, você acabou de entender o que é um neurônio artificial."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, veja os trechos de 09:12 a 13:09 (O neurônio vira matemática e Um neurônio decidindo: o guarda-chuva)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Sempre que ouvir a palavra peso em inteligência artificial, traduza mentalmente para nível de importância daquela informação na decisão final."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "A computer does not have living cells, so scientists created a very simple mathematical version of the biological neuron. Its job stays the same: receive a few clues, assign a different weight to each one, and decide an answer."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagine you are leaving home and want to decide whether to take an umbrella. You check three clues: Is the sky full of dark clouds? Did the weather forecast say rain? Are you coming back late at night?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Not all clues matter equally. A rain forecast matters more than simply leaving without a jacket. An artificial neuron does exactly that: it multiplies each clue by its importance (called a weight), adds everything up, and compares the result to a decision threshold."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the sum passes the threshold, the answer is yes, take the umbrella. If it does not, the answer is no, leave it at home. Even without a single scary formula, you just understood what an artificial neuron is."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, watch the sections from 09:12 to 13:09 (The neuron becomes mathematics and A neuron deciding: the umbrella)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Whenever you hear the word weight in artificial intelligence, mentally translate it as how important that piece of information is to the final decision."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Una computadora no tiene células vivas, así que los científicos crearon una versión matemática muy simple de la neurona biológica. Su papel sigue siendo el mismo: recibir algunas pistas, dar un peso distinto a cada una y decidir una respuesta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagina que estás saliendo de casa y quieres decidir si llevas el paraguas. Observas tres pistas: ¿el cielo está lleno de nubes oscuras? ¿El pronóstico del tiempo anunció lluvia? ¿Vas a volver tarde en la noche?"
+          },
+          {
+            "type": "paragraph",
+            "text": "No todas las pistas tienen la misma importancia. El pronóstico de lluvia pesa más que salir sin abrigo. Una neurona artificial hace exactamente eso: multiplica cada pista por su importancia (llamada peso), suma todo y compara con un límite de decisión."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si la suma supera el límite, la respuesta es sí, lleva el paraguas. Si no lo supera, la respuesta es no, déjalo en casa. Incluso sin ninguna fórmula aterradora, acabas de entender qué es una neurona artificial."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, mira los tramos de 09:12 a 13:09 (La neurona se vuelve matemática y Una neurona decidiendo: el paraguas)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Siempre que oigas la palabra peso en inteligencia artificial, tradúcela mentalmente por nivel de importancia de esa información en la decisión final."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Un ordinateur n'a pas de cellules vivantes, alors les scientifiques ont créé une version mathématique très simple du neurone biologique. Son rôle reste le même : recevoir quelques indices, donner un poids différent à chacun et décider d'une réponse."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imaginez que vous sortez de chez vous et voulez décider si vous prenez un parapluie. Vous observez trois indices : le ciel est-il rempli de nuages sombres ? La météo annonce-t-elle de la pluie ? Allez-vous rentrer tard le soir ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tous les indices n'ont pas la même importance. Une prévision de pluie pèse plus lourd que le simple fait de sortir sans veste. Un neurone artificiel fait exactement cela : il multiplie chaque indice par son importance (appelée poids), additionne tout et compare à un seuil de décision."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si la somme dépasse le seuil, la réponse est oui, prenez le parapluie. Sinon, la réponse est non, laissez-le à la maison. Même sans aucune formule effrayante, vous venez de comprendre ce qu'est un neurone artificiel."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, regardez les passages de 09:12 à 13:09 (Le neurone devient mathématique et Un neurone qui décide : le parapluie)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Chaque fois que vous entendez le mot poids en intelligence artificielle, traduisez-le mentalement par niveau d'importance de cette information dans la décision finale."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Un computer non ha cellule viventi, quindi gli scienziati hanno creato una versione matematica molto semplice del neurone biologico. Il suo compito resta lo stesso: ricevere alcuni indizi, dare un peso diverso a ciascuno e decidere una risposta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Immagina di uscire di casa e voler decidere se portare l'ombrello. Osservi tre indizi: il cielo è pieno di nuvole scure? Le previsioni annunciano pioggia? Tornerai tardi la sera?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Non tutti gli indizi hanno la stessa importanza. La previsione di pioggia pesa più del semplice uscire senza giacca. Un neurone artificiale fa esattamente questo: moltiplica ogni indizio per la sua importanza (chiamata peso), somma tutto e confronta con una soglia decisionale."
+          },
+          {
+            "type": "paragraph",
+            "text": "Se la somma supera la soglia, la risposta è sì, porta l'ombrello. Se non la supera, la risposta è no, lascialo a casa. Anche senza alcuna formula spaventosa, hai appena capito cos'è un neurone artificiale."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, guarda le parti da 09:12 a 13:09 (Il neurone diventa matematica e Un neurone che decide: l'ombrello)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Ogni volta che senti la parola peso nell'intelligenza artificiale, traducila mentalmente in livello di importanza di quell'informazione nella decisione finale."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "No exemplo de decidir se vale a pena levar o guarda-chuva, o que representa o peso de cada pista?",
+          "en": "In the example of deciding whether to bring an umbrella, what does the weight of each clue represent?",
+          "es": "En el ejemplo de decidir si vale la pena llevar el paraguas, ¿qué representa el peso de cada pista?",
+          "fr": "Dans l'exemple pour décider de prendre un parapluie, que représente le poids de chaque indice ?",
+          "it": "Nell'esempio per decidere se portare l'ombrello, cosa rappresenta il peso di ogni indizio?"
+        },
+        "options": {
+          "pt": [
+            "O peso físico em gramas do guarda-chuva dentro da mochila",
+            "O grau de importância que cada pista tem na hora de tomar a decisão",
+            "A quantidade de memória ocupada pelo aplicativo de clima",
+            "O tempo que o computador leva para desligar a tela"
+          ],
+          "en": [
+            "The physical weight in grams of the umbrella inside your bag",
+            "How important each clue is when making the decision",
+            "The amount of memory used by the weather app",
+            "The time the computer takes to turn off the screen"
+          ],
+          "es": [
+            "El peso físico en gramos del paraguas dentro de la mochila",
+            "El grado de importancia que tiene cada pista al tomar la decisión",
+            "La cantidad de memoria ocupada por la aplicación del clima",
+            "El tiempo que tarda la computadora en apagar la pantalla"
+          ],
+          "fr": [
+            "Le poids physique en grammes du parapluie dans le sac",
+            "Le degré d'importance de chaque indice au moment de prendre la décision",
+            "La quantité de mémoire utilisée par l'application météo",
+            "Le temps que met l'ordinateur pour éteindre l'écran"
+          ],
+          "it": [
+            "Il peso fisico in grammi dell'ombrello dentro lo zaino",
+            "Il grado di importanza di ogni indizio quando si prende la decisione",
+            "La quantità di memoria occupata dall'app del meteo",
+            "Il tempo impiegato dal computer per spegnere lo schermo"
+          ]
+        },
+        "correctAnswerIndex": 1,
+        "explanation": {
+          "pt": "O peso indica o quanto uma pista influencia a decisão final. Pistas mais decisivas, como a chance real de chuva, recebem peso maior do que detalhes menos relevantes.",
+          "en": "The weight shows how strongly a clue influences the final decision. More decisive clues, like the real chance of rain, receive a higher weight than less relevant details.",
+          "es": "El peso indica cuánto influye una pista en la decisión final. Las pistas más decisivas, como la probabilidad real de lluvia, reciben un peso mayor que los detalles menos relevantes.",
+          "fr": "Le poids indique à quel point un indice influence la décision finale. Les indices les plus décisifs, comme le vrai risque de pluie, reçoivent un poids plus grand que les détails secondaires.",
+          "it": "Il peso indica quanto un indizio influenza la decisione finale. Gli indizi più decisivi, come la reale probabilità di pioggia, ricevono un peso maggiore rispetto ai dettagli meno rilevanti."
+        }
+      },
+      "order": 3
+    },
+    {
+      "id": "aula_4",
+      "title": {
+        "pt": "4. O limite de um neurônio só e a troca do interruptor pelo dimmer",
+        "en": "4. The limit of one neuron and switching from a light switch to a dimmer",
+        "es": "4. El límite de una sola neurona y el cambio del interruptor al regulador",
+        "fr": "4. La limite d'un seul neurone et le passage de l'interrupteur au variateur",
+        "it": "4. Il limite di un solo neurone e il passaggio dall'interruttore al dimmer"
+      },
+      "summary": {
+        "pt": "Entenda por que um único neurônio não dá conta de problemas complexos e por que respostas graduais tornam a IA muito mais inteligente.",
+        "en": "Understand why a single neuron cannot handle complex problems and why gradual responses make AI much smarter.",
+        "es": "Entiende por qué una sola neurona no puede con problemas complejos y por qué las respuestas graduales hacen que la IA sea mucho más inteligente.",
+        "fr": "Comprenez pourquoi un seul neurone ne suffit pas pour des problèmes complexes et pourquoi des réponses graduelles rendent l'IA bien plus intelligente.",
+        "it": "Capisci perché un solo neurone non basta per problemi complessi e perché risposte graduali rendono l'IA molto più intelligente."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Um único neurônio artificial funciona bem para escolhas simples, que podem ser separadas com um sim ou não bem claro. Porém, quando a situação do mundo real mistura várias combinações diferentes ao mesmo tempo, um neurônio sozinho não consegue dar conta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Para lidar com problemas do dia a dia, como reconhecer uma foto ou entender uma frase, precisamos juntar muitos neurônios em grupo, formando camadas. Cada camada enxerga um pedacinho da resposta e passa o resultado para a camada seguinte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Além disso, houve uma mudança fundamental: em vez de funcionar como um interruptor de luz comum, que só fica totalmente ligado ou totalmente desligado, o neurônio passou a funcionar como um dimmer, aquele botão giratório que regula o brilho da lâmpada aos poucos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Com o dimmer, o neurônio pode responder quase nada, um pouco, metade, bastante ou totalmente. Esse ajuste suave permite que pequenos erros sejam corrigidos aos poucos, sem saltos bruscos, o que é essencial para uma rede aprender de verdade."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, assista aos capítulos de 13:09 a 17:25 (O que um único neurônio não consegue fazer e Do interruptor ao dimmer)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Pense na diferença entre um botão de liga e desliga e o volume do som. Com ajuste gradual, dá para chegar exatamente no ponto certo."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "A single artificial neuron works well for simple choices that can be split into a clear yes or no. However, when a real-world situation mixes several combinations at once, one neuron alone cannot handle it."
+          },
+          {
+            "type": "paragraph",
+            "text": "To deal with everyday problems, like recognizing a photo or understanding a sentence, we need to group many neurons together in layers. Each layer spots a small piece of the answer and passes the result to the next layer."
+          },
+          {
+            "type": "paragraph",
+            "text": "In addition, there was a key shift: instead of working like a regular light switch that is either fully on or fully off, the neuron began working like a dimmer, the dial that smoothly adjusts a lamp's brightness."
+          },
+          {
+            "type": "paragraph",
+            "text": "With a dimmer, the neuron can respond barely at all, a little, halfway, quite a bit, or fully. This smooth adjustment lets small errors be fixed gradually, without sudden jumps, which is essential for a network to truly learn."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, watch the chapters from 13:09 to 17:25 (What a single neuron cannot do and From the switch to the dimmer)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Think of the difference between an on/off button and a volume knob. With gradual control, you can dial in the exact right spot."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Una sola neurona artificial funciona bien para elecciones simples que pueden separarse con un sí o un no muy claro. Sin embargo, cuando una situación del mundo real mezcla varias combinaciones al mismo tiempo, una neurona sola no puede resolverlo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Para afrontar problemas cotidianos, como reconocer una foto o entender una frase, necesitamos juntar muchas neuronas en grupo, formando capas. Cada capa detecta un pequeño trozo de la respuesta y pasa el resultado a la capa siguiente."
+          },
+          {
+            "type": "paragraph",
+            "text": "Además, hubo un cambio clave: en vez de funcionar como un interruptor común de luz, que solo queda totalmente encendido o totalmente apagado, la neurona pasó a funcionar como un regulador o dimmer, ese botón giratorio que ajusta el brillo de la lámpara poco a poco."
+          },
+          {
+            "type": "paragraph",
+            "text": "Con el regulador, la neurona puede responder casi nada, un poco, a medias, bastante o del todo. Ese ajuste suave permite corregir pequeños errores poco a poco, sin saltos bruscos, lo cual es esencial para que una red aprenda de verdad."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, mira los capítulos de 13:09 a 17:25 (Lo que una sola neurona no puede hacer y Del interruptor al dimmer)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Piensa en la diferencia entre un botón de encendido y apagado y el volumen del sonido. Con un ajuste gradual, se puede llegar exactamente al punto justo."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Un seul neurone artificiel fonctionne bien pour des choix simples qui se séparent nettement en oui ou non. Mais lorsqu'une situation réelle mélange plusieurs combinaisons en même temps, un neurone isolé ne peut pas y arriver."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pour traiter des problèmes du quotidien, comme reconnaître une photo ou comprendre une phrase, il faut regrouper de nombreux neurones en couches. Chaque couche repère un petit morceau de la réponse et transmet le résultat à la couche suivante."
+          },
+          {
+            "type": "paragraph",
+            "text": "De plus, un changement essentiel a eu lieu : au lieu de fonctionner comme un interrupteur classique qui est soit totalement allumé soit totalement éteint, le neurone s'est mis à fonctionner comme un variateur, ce bouton rotatif qui règle doucement la luminosité d'une lampe."
+          },
+          {
+            "type": "paragraph",
+            "text": "Avec le variateur, le neurone peut répondre presque pas, un peu, à moitié, beaucoup ou totalement. Ce réglage fluide permet de corriger les petites erreurs progressivement, sans à-coups, ce qui est indispensable pour qu'un réseau apprenne vraiment."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, regardez les chapitres de 13:09 à 17:25 (Ce qu'un seul neurone ne peut pas faire et De l'interrupteur au variateur)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Pensez à la différence entre un bouton marche/arrêt et le réglage du volume. Avec un ajustement graduel, on peut atteindre exactement le bon niveau."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Un singolo neurone artificiale funziona bene per scelte semplici che si dividono in un sì o un no netto. Tuttavia, quando una situazione reale mescola più combinazioni contemporaneamente, un neurone da solo non basta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Per affrontare problemi quotidiani, come riconoscere una foto o capire una frase, dobbiamo riunire molti neuroni in strati. Ogni strato individua un piccolo pezzetto della risposta e passa il risultato allo strato successivo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Inoltre c'è stato un cambiamento fondamentale: invece di funzionare come un normale interruttore della luce, solo del tutto acceso o del tutto spento, il neurone ha iniziato a funzionare come un dimmer, la manopola che regola la luminosità della lampada poco a poco."
+          },
+          {
+            "type": "paragraph",
+            "text": "Con il dimmer, il neurone può rispondere quasi per niente, un po', a metà, abbastanza o completamente. Questa regolazione morbida permette di correggere i piccoli errori gradualmente, senza salti bruschi, ed è essenziale affinché una rete impari davvero."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, guarda i capitoli da 13:09 a 17:25 (Cosa un solo neurone non può fare e Dall'interruttore al dimmer)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Pensa alla differenza tra un pulsante acceso/spento e il volume dell'audio. Con una regolazione graduale si può arrivare esattamente al punto giusto."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "Por que trocar o interruptor (ligado ou desligado) pelo dimmer (ajuste suave) ajudou tanto as redes neurais?",
+          "en": "Why did replacing the switch (on or off) with a dimmer (smooth adjustment) help neural networks so much?",
+          "es": "¿Por qué cambiar el interruptor (encendido o apagado) por el regulador o dimmer (ajuste suave) ayudó tanto a las redes neuronales?",
+          "fr": "Pourquoi remplacer l'interrupteur (allumé ou éteint) par un variateur (réglage fluide) a-t-il autant aidé les réseaux de neurones ?",
+          "it": "Perché sostituire l'interruttore (acceso o spento) con un dimmer (regolazione morbida) ha aiutato così tanto le reti neurali?"
+        },
+        "options": {
+          "pt": [
+            "Porque economiza a energia da tela do celular durante a noite",
+            "Porque impede que o computador precise fazer qualquer tipo de soma",
+            "Porque transforma vários neurônios em apenas um neurônio gigante",
+            "Porque permite respostas graduais e ajustes finos na hora de aprender"
+          ],
+          "en": [
+            "Because it saves phone screen battery during the night",
+            "Because it stops the computer from having to do any additions",
+            "Because it turns several neurons into a single giant neuron",
+            "Because it enables gradual responses and fine adjustments when learning"
+          ],
+          "es": [
+            "Porque ahorra batería de la pantalla del celular durante la noche",
+            "Porque impide que la computadora tenga que hacer cualquier tipo de suma",
+            "Porque transforma varias neuronas en una sola neurona gigante",
+            "Porque permite respuestas graduales y ajustes finos al momento de aprender"
+          ],
+          "fr": [
+            "Parce que cela économise la batterie de l'écran du téléphone pendant la nuit",
+            "Parce que cela empêche l'ordinateur de devoir faire des additions",
+            "Parce que cela transforme plusieurs neurones en un seul neurone géant",
+            "Parce que cela permet des réponses graduelles et des réglages fins en apprenant"
+          ],
+          "it": [
+            "Perché fa risparmiare la batteria dello schermo del telefono di notte",
+            "Perché impedisce al computer di dover fare qualsiasi somma",
+            "Perché trasforma molti neuroni in un unico neurone gigante",
+            "Perché permette risposte graduali e regolazioni fini durante l'apprendimento"
+          ]
+        },
+        "correctAnswerIndex": 3,
+        "explanation": {
+          "pt": "Respostas graduais permitem medir pequenas diferenças de certeza e ajustar os pesos aos poucos até a rede chegar bem perto da resposta correta.",
+          "en": "Gradual responses let the network measure small differences in certainty and adjust weights little by little until it gets close to the right answer.",
+          "es": "Las respuestas graduales permiten medir pequeñas diferencias de certeza y ajustar los pesos poco a poco hasta acercarse a la respuesta correcta.",
+          "fr": "Les réponses graduelles permettent de mesurer de petites différences de certitude et d'ajuster les poids petit à petit jusqu'à approcher la bonne réponse.",
+          "it": "Le risposte graduali permettono di misurare piccole differenze di certezza e regolare i pesi poco a poco finché ci si avvicina alla risposta corretta."
+        }
+      },
+      "order": 4
+    },
+    {
+      "id": "aula_5",
+      "title": {
+        "pt": "5. Uma rede que lê números e mede o próprio erro",
+        "en": "5. A network that reads numbers and measures its own error",
+        "es": "5. Una red que lee números y mide su propio error",
+        "fr": "5. Un réseau qui lit des nombres et mesure sa propre erreur",
+        "it": "5. Una rete che legge numeri e misura il proprio errore"
+      },
+      "summary": {
+        "pt": "Descubra como imagens e dados viram números para uma rede neural e como o erro funciona como um guia para acertar melhor.",
+        "en": "Discover how images and data become numbers for a neural network and how error works like a guide to getting answers right.",
+        "es": "Descubre cómo las imágenes y los datos se convierten en números para una red neuronal y cómo el error sirve de guía para acertar mejor.",
+        "fr": "Découvrez comment les images et les données deviennent des nombres pour un réseau de neurones et comment l'erreur sert de guide pour mieux réussir.",
+        "it": "Scopri come immagini e dati diventano numeri per una rete neurale e come l'errore funge da guida per migliorare."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Uma rede neural não tem olhos como os nossos. Quando você mostra a foto de um número escrito à mão para o computador, ela enxerga na verdade uma grade cheia de quadradinhos minúsculos, onde cada quadradinho tem um número indicando se está mais claro ou mais escuro."
+          },
+          {
+            "type": "paragraph",
+            "text": "Esses números entram pela primeira camada da rede, viajam por camadas intermediárias que procuram pequenos traços e curvas, e saem na última camada dando uma nota para cada possibilidade, por exemplo: qual é a chance de esse desenho ser um 3, um 8 ou um 5?"
+          },
+          {
+            "type": "paragraph",
+            "text": "No começo, a rede erra bastante porque seus pesos foram definidos de forma aleatória. Para melhorar, ela precisa saber o quão longe passou da resposta certa. Esse tamanho da distância entre o palpite e a resposta correta se chama erro."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagine sintonizar uma estação de rádio antiga girando o botão. Quando você ouve chiado, percebe que está fora do ponto. Ao girar um pouquinho e ouvir a música mais limpa, você sabe que está no caminho certo. O erro serve justamente para mostrar se o ajuste deixou a resposta melhor ou pior."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, veja os trechos de 17:25 a 21:20 (Uma rede que lê números e O erro e o botão do rádio)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Sem medir o erro, a inteligência artificial não teria como saber se está acertando ou apenas chutando no escuro."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "A neural network does not have eyes like ours. When you show the computer a photo of a handwritten number, it actually sees a grid filled with tiny squares, where each square has a number showing whether it is lighter or darker."
+          },
+          {
+            "type": "paragraph",
+            "text": "Those numbers enter through the first layer of the network, travel through middle layers that look for tiny strokes and curves, and exit at the final layer giving a score for each option, for example: what is the chance this drawing is a 3, an 8, or a 5?"
+          },
+          {
+            "type": "paragraph",
+            "text": "At first, the network makes lots of mistakes because its weights were set randomly. To improve, it needs to know how far it missed the right answer. The size of the gap between the guess and the right answer is called the error."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagine tuning an old radio station by turning the dial. When you hear static, you know you are off target. When you turn a little and hear clearer music, you know you are moving the right way. The error shows whether an adjustment made the answer better or worse."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, watch the sections from 17:25 to 21:20 (A network that reads numbers and The error and the radio button)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Without measuring the error, artificial intelligence would have no way to tell whether it is getting closer or just guessing in the dark."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Una red neuronal no tiene ojos como los nuestros. Cuando le muestras la foto de un número escrito a mano a la computadora, en realidad ve una cuadrícula llena de cuadritos diminutos, donde cada cuadrito tiene un número que indica si es más claro o más oscuro."
+          },
+          {
+            "type": "paragraph",
+            "text": "Esos números entran por la primera capa de la red, viajan por capas intermedias que buscan pequeños trazos y curvas, y salen en la última capa dando una nota a cada posibilidad, por ejemplo: ¿cuál es la probabilidad de que este dibujo sea un 3, un 8 o un 5?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Al principio, la red falla bastante porque sus pesos se definieron al azar. Para mejorar, necesita saber qué tan lejos quedó de la respuesta correcta. El tamaño de la distancia entre la suposición y la respuesta correcta se llama error."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagina sintonizar una estación de radio antigua girando la perilla. Cuando oyes estática, notas que estás fuera de punto. Al girar un poco y escuchar la música más limpia, sabes que vas por buen camino. El error sirve justamente para mostrar si el ajuste mejoró o empeoró la respuesta."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, mira los tramos de 17:25 a 21:20 (Una red que lee números y El error y el botón de la radio)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Sin medir el error, la inteligencia artificial no tendría forma de saber si está acertando o simplemente adivinando a ciegas."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Un réseau de neurones n'a pas d'yeux comme les nôtres. Quand vous montrez la photo d'un chiffre écrit à la main à l'ordinateur, il voit en réalité une grille remplie de tout petits carrés, chacun portant un nombre indiquant s'il est plus clair ou plus sombre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ces nombres entrent par la première couche du réseau, traversent des couches intermédiaires qui cherchent des petits traits et courbes, et sortent par la dernière couche en donnant une note à chaque possibilité, par exemple : quelle est la chance que ce dessin soit un 3, un 8 ou un 5 ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Au début, le réseau se trompe beaucoup car ses poids sont fixés au hasard. Pour progresser, il doit savoir à quelle distance il est de la bonne réponse. L'écart entre sa supposition et la bonne réponse s'appelle l'erreur."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imaginez régler une vieille radio en tournant le bouton. Quand vous entendez des parasites, vous êtes à côté de la station. En tournant un peu et en entendant une musique plus claire, vous savez que vous allez dans la bonne direction. L'erreur sert justement à montrer si le réglage améliore ou dégrade la réponse."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, regardez les passages de 17:25 à 21:20 (Un réseau qui lit des nombres et L'erreur et le bouton de la radio)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Sans mesurer l'erreur, l'intelligence artificielle n'aurait aucun moyen de savoir si elle s'approche de la vérité ou si elle devine au hasard."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Una rete neurale non ha occhi come i nostri. Quando mostri al computer la foto di un numero scritto a mano, in realtà vede una griglia piena di quadratini minuscoli, dove ognuno ha un numero che indica se è più chiaro o più scuro."
+          },
+          {
+            "type": "paragraph",
+            "text": "Questi numeri entrano nel primo strato della rete, attraversano strati intermedi che cercano piccoli tratti e curve, ed escono dall'ultimo strato dando un punteggio a ogni possibilità, per esempio: qual è la probabilità che questo disegno sia un 3, un 8 o un 5?"
+          },
+          {
+            "type": "paragraph",
+            "text": "All'inizio la rete sbaglia molto perché i suoi pesi vengono impostati a caso. Per migliorare, deve sapere quanto si è allontanata dalla risposta giusta. La distanza tra il tentativo e la risposta corretta si chiama errore."
+          },
+          {
+            "type": "paragraph",
+            "text": "Immagina di sintonizzare una vecchia radio girando la manopola. Quando senti fruscio, capisci che sei fuori stazione. Girando un po' e sentendo la musica più pulita, sai di andare nella direzione giusta. L'errore serve proprio a mostrare se la regolazione ha migliorato o peggiorato la risposta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, guarda le parti da 17:25 a 21:20 (Una rete che legge numeri e L'errore e la manopola della radio)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Senza misurare l'errore, l'intelligenza artificiale non avrebbe modo di capire se sta migliorando o se sta solo tirando a indovinare."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "Qual é o papel do erro durante o treinamento de uma rede neural?",
+          "en": "What is the role of error during the training of a neural network?",
+          "es": "¿Cuál es el papel del error durante el entrenamiento de una red neuronal?",
+          "fr": "Quel est le rôle de l'erreur pendant l'entraînement d'un réseau de neurones ?",
+          "it": "Qual è il ruolo dell'errore durante l'addestramento di una rete neurale?"
+        },
+        "options": {
+          "pt": [
+            "Desligar o computador automaticamente toda vez que a rede errar",
+            "Medir o quanto a resposta da rede ficou longe do alvo para guiar os ajustes",
+            "Apagar os exemplos corretos que a máquina já tinha visto antes",
+            "Esconder do usuário que a rede ainda está aprendendo"
+          ],
+          "en": [
+            "To shut down the computer automatically every time the network fails",
+            "To measure how far the network's answer was from the target to guide adjustments",
+            "To erase correct examples the machine had already seen before",
+            "To hide from the user that the network is still learning"
+          ],
+          "es": [
+            "Apagar la computadora automáticamente cada vez que la red se equivoque",
+            "Medir qué tan lejos quedó la respuesta del objetivo para guiar los ajustes",
+            "Borrar los ejemplos correctos que la máquina ya había visto antes",
+            "Ocultar al usuario que la red todavía está aprendiendo"
+          ],
+          "fr": [
+            "Éteindre l'ordinateur automatiquement à chaque erreur du réseau",
+            "Mesurer à quelle distance la réponse se trouve de la cible pour guider les réglages",
+            "Effacer les exemples corrects que la machine avait déjà vus",
+            "Cacher à l'utilisateur que le réseau est encore en train d'apprendre"
+          ],
+          "it": [
+            "Spegnere il computer automaticamente ogni volta che la rete sbaglia",
+            "Misurare quanto la risposta è rimasta lontana dall'obiettivo per guidare le regolazioni",
+            "Cancellare gli esempi corretti che la macchina aveva già visto prima",
+            "Nascondere all'utente che la rete sta ancora imparando"
+          ]
+        },
+        "correctAnswerIndex": 1,
+        "explanation": {
+          "pt": "O erro funciona como uma bússola: ele mede a distância entre o palpite atual e o resultado esperado, mostrando em que direção a rede deve girar seus ajustes.",
+          "en": "The error works like a compass: it measures the distance between the current guess and the expected result, showing which way the network should turn its adjustments.",
+          "es": "El error funciona como una brújula: mide la distancia entre la suposición actual y el resultado esperado, mostrando en qué dirección la red debe girar sus ajustes.",
+          "fr": "L'erreur agit comme une boussole : elle mesure la distance entre la supposition actuelle et le résultat attendu, indiquant dans quel sens ajuster les réglages.",
+          "it": "L'errore funziona come una bussola: misura la distanza tra il tentativo attuale e il risultato atteso, mostrando in quale direzione la rete deve regolare i pesi."
+        }
+      },
+      "order": 5
+    },
+    {
+      "id": "aula_6",
+      "title": {
+        "pt": "6. De quem é a culpa? Como a rede aprende sozinha",
+        "en": "6. Whose fault is it? How the network learns on its own",
+        "es": "6. ¿De quién es la culpa? Cómo aprende la red por sí sola",
+        "fr": "6. À qui la faute ? Comment le réseau apprend tout seul",
+        "it": "6. Di chi è la colpa? Come la rete impara da sola"
+      },
+      "summary": {
+        "pt": "Veja como a rede descobre quais conexões mais contribuíram para um erro e se corrige passo a passo depois de muitos exemplos.",
+        "en": "See how the network finds out which connections contributed most to an error and corrects itself step by step over many examples.",
+        "es": "Mira cómo la red descubre qué conexiones contribuyeron más a un error y se corrige paso a paso después de muchos ejemplos.",
+        "fr": "Voyez comment le réseau découvre quelles connexions ont le plus contribué à une erreur et se corrige pas à pas après de nombreux exemples.",
+        "it": "Scopri come la rete capisce quali connessioni hanno contribuito di più a un errore e si corregge passo dopo passo su molti esempi."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Depois que a rede dá um palpite errado, surge uma pergunta lógica: entre tantos neurônios ligados uns aos outros, de quem foi a culpa por aquele erro?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Para responder isso, a rede olha para trás, saindo da resposta final e voltando camada por camada até o início. Ela descobre quais ligações empurraram mais a decisão para o lado errado e quais ajudaram a acertar."
+          },
+          {
+            "type": "paragraph",
+            "text": "Com essa informação na mão, a máquina faz apenas um ajuste bem pequenininho em cada peso envolvido, sem estragar o que já estava funcionando bem. Um único exemplo quase não muda tudo, mas pense no efeito disso repetido milhões de vezes com milhares de exemplos diferentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "É como treinar arremessos no basquete. A cada bola que bate no aro, você sente se jogou forte demais ou para o lado, e corrige um pouco o movimento da mão. Depois de muita prática, você passa a acertar com naturalidade. É exatamente assim que a rede aprende."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, acompanhe os capítulos de 21:20 a 24:56 (De quem é a culpa e A rede aprende)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Ninguém programa manualmente cada detalhe de como reconhecer um cachorro ou uma letra. Os humanos constroem a rede e mostram os exemplos; a própria rede vai corrigindo seus pesos até aprender."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "After the network makes a wrong guess, a natural question comes up: among so many neurons connected to each other, whose fault was that mistake?"
+          },
+          {
+            "type": "paragraph",
+            "text": "To answer that, the network looks backward, starting at the final answer and stepping back layer by layer to the beginning. It discovers which connections pushed the decision hardest in the wrong direction and which helped get it right."
+          },
+          {
+            "type": "paragraph",
+            "text": "With that information in hand, the machine makes only a very tiny adjustment to each weight involved, without ruining what was already working well. A single example barely changes anything, but think of the effect repeated millions of times across thousands of examples."
+          },
+          {
+            "type": "paragraph",
+            "text": "It is just like practicing basketball shots. Every time the ball hits the rim, you feel whether you threw too hard or off to the side, and you slightly adjust your hand motion. After lots of practice, you start hitting shots naturally. That is exactly how the network learns."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, follow the chapters from 21:20 to 24:56 (Whose fault is it and The network learns)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Nobody manually writes every rule for recognizing a dog or a letter. Humans build the network and show the examples; the network itself keeps correcting its weights until it learns."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Después de que la red da una respuesta equivocada, surge una pregunta lógica: entre tantas neuronas conectadas entre sí, ¿de quién fue la culpa por ese error?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Para responder eso, la red mira hacia atrás, saliendo de la respuesta final y volviendo capa por capa hasta el inicio. Descubre qué enlaces empujaron más la decisión hacia el lado equivocado y cuáles ayudaron a acertar."
+          },
+          {
+            "type": "paragraph",
+            "text": "Con esa información en mano, la máquina hace apenas un ajuste muy pequeño en cada peso involucrado, sin estropear lo que ya funcionaba bien. Un solo ejemplo casi no cambia nada, pero piensa en el efecto de repetirlo millones de veces con miles de ejemplos distintos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Es como entrenar tiros en el baloncesto. Cada vez que el balón golpea el aro, sientes si lanzaste demasiado fuerte o hacia un lado, y corriges un poco el movimiento de la mano. Tras mucha práctica, empiezas a encestar con naturalidad. Así es exactamente como aprende la red."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, sigue los capítulos de 21:20 a 24:56 (De quién es la culpa y La red aprende)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Nadie programa manualmente cada detalle de cómo reconocer un perro o una letra. Los humanos construyen la red y muestran los ejemplos; la propia red va corrigiendo sus pesos hasta aprender."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Après une mauvaise supposition du réseau, une question logique se pose : parmi tant de neurones reliés entre eux, à qui revient la faute de cette erreur ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pour y répondre, le réseau regarde en arrière, en partant de la réponse finale et en remontant couche par couche jusqu'au début. Il découvre quels liens ont le plus poussé la décision dans la mauvaise direction et lesquels ont aidé à trouver juste."
+          },
+          {
+            "type": "paragraph",
+            "text": "Avec cette information, la machine effectue seulement un tout petit ajustement sur chaque poids concerné, sans abîmer ce qui marchait déjà bien. Un seul exemple ne change presque rien, mais imaginez l'effet répété des millions de fois sur des milliers d'exemples."
+          },
+          {
+            "type": "paragraph",
+            "text": "C'est comme s'entraîner aux lancers francs au basket. À chaque ballon qui touche l'arceau, vous sentez si vous avez lancé trop fort ou de côté, et vous corrigez légèrement votre geste. Après beaucoup d'entraînement, vous marquez naturellement. C'est exactement ainsi que le réseau apprend."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, suivez les chapitres de 21:20 à 24:56 (À qui la faute et Le réseau apprend)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Personne ne programme à la main chaque détail pour reconnaître un chien ou une lettre. Les humains construisent le réseau et montrent les exemples ; le réseau corrige lui-même ses poids jusqu'à apprendre."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Dopo che la rete ha dato un tentativo sbagliato, nasce una domanda logica: tra tanti neuroni collegati tra loro, di chi è stata la colpa di quell'errore?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Per rispondere, la rete guarda indietro, partendo dalla risposta finale e risalendo strato dopo strato fino all'inizio. Scopre quali collegamenti hanno spinto di più la decisione verso il lato sbagliato e quali hanno aiutato a indovinare."
+          },
+          {
+            "type": "paragraph",
+            "text": "Con questa informazione, la macchina fa solo una piccolissima regolazione su ogni peso coinvolto, senza rovinare ciò che già funzionava bene. Un solo esempio cambia quasi nulla, ma pensa all'effetto ripetuto milioni di volte su migliaia di esempi diversi."
+          },
+          {
+            "type": "paragraph",
+            "text": "È come allenarsi ai tiri nel basket. Ogni volta che la palla tocca il ferro, senti se hai tirato troppo forte o di lato e correggi un po' il movimento della mano. Dopo tanta pratica, inizi a fare canestro con naturalezza. È esattamente così che la rete impara."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, segui i capitoli da 21:20 a 24:56 (Di chi è la colpa e La rete impara)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Nessuno programma a mano ogni dettaglio per riconoscere un cane o una lettera. Gli esseri umani costruiscono la rete e mostrano gli esempi; è la rete stessa a correggere i propri pesi finché non impara."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "Como a rede neural corrige um erro depois de descobrir quais conexões contribuíram para ele?",
+          "en": "How does a neural network fix a mistake after discovering which connections contributed to it?",
+          "es": "¿Cómo corrige la red neuronal un error tras descubrir qué conexiones contribuyeron a él?",
+          "fr": "Comment un réseau de neurones corrige-t-il une erreur après avoir découvert quelles connexions y ont contribué ?",
+          "it": "Come corregge una rete neurale un errore dopo aver scoperto quali connessioni vi hanno contribuito?"
+        },
+        "options": {
+          "pt": [
+            "Trocando todos os pesos por números aleatórios a cada nova tentativa",
+            "Parando de usar completamente qualquer camada intermediária",
+            "Fazendo pequenos ajustes nos pesos responsáveis e repetindo isso muitos milhões de vezes",
+            "Esperando que uma pessoa reescreva manualmente todas as regras de cada palavra"
+          ],
+          "en": [
+            "By replacing all weights with random numbers on every new attempt",
+            "By completely stopping the use of any middle layer",
+            "By making small adjustments to the responsible weights and repeating millions of times",
+            "By waiting for a person to manually rewrite all rules for every word"
+          ],
+          "es": [
+            "Cambiando todos los pesos por números aleatorios en cada intento nuevo",
+            "Dejando de usar por completo cualquier capa intermedia",
+            "Haciendo pequeños ajustes en los pesos responsables y repitiéndolo millones de veces",
+            "Esperando a que una persona reescriba manualmente todas las reglas de cada palabra"
+          ],
+          "fr": [
+            "En remplaçant tous les poids par des nombres aléatoires à chaque essai",
+            "En arrêtant complètement d'utiliser toute couche intermédiaire",
+            "En faisant de petits ajustements sur les poids responsables et en répétant des millions de fois",
+            "En attendant qu'une personne réécrive manuellement toutes les règles de chaque mot"
+          ],
+          "it": [
+            "Sostituendo tutti i pesi con numeri casuali a ogni nuovo tentativo",
+            "Smettendo del tutto di usare qualsiasi strato intermedio",
+            "Facendo piccole regolazioni sui pesi responsabili e ripetendolo milioni di volte",
+            "Aspettando che una persona riscriva a mano tutte le regole di ogni parola"
+          ]
+        },
+        "correctAnswerIndex": 2,
+        "explanation": {
+          "pt": "A força do treinamento está nos pequenos ajustes contínuos. Mudando um pouquinho por vez ao longo de muitos exemplos, a rede encontra o equilíbrio certo.",
+          "en": "The strength of training lies in continuous tiny adjustments. Changing just a little at a time across many examples lets the network find the right balance.",
+          "es": "La fuerza del entrenamiento está en los pequeños ajustes continuos. Cambiando un poquito cada vez a lo largo de muchos ejemplos, la red encuentra el equilibrio correcto.",
+          "fr": "La force de l'entraînement réside dans de minuscules ajustements continus. En changeant un peu à chaque fois au fil de nombreux exemples, le réseau trouve le bon équilibre.",
+          "it": "La forza dell'addestramento sta nelle piccole regolazioni continue. Cambiando un pochino alla volta su molti esempi, la rete trova il giusto equilibrio."
+        }
+      },
+      "order": 6
+    },
+    {
+      "id": "aula_7",
+      "title": {
+        "pt": "7. Palavras viram números e o mapa dos significados",
+        "en": "7. Words become numbers and the map of meanings",
+        "es": "7. Las palabras se vuelven números y el mapa de significados",
+        "fr": "7. Les mots deviennent des nombres et la carte des sens",
+        "it": "7. Le parole diventano numeri e la mappa dei significati"
+      },
+      "summary": {
+        "pt": "Entenda como a inteligência artificial transforma texto em números e organiza ideias parecidas perto umas das outras.",
+        "en": "Understand how artificial intelligence turns text into numbers and places similar ideas close to each other.",
+        "es": "Entiende cómo la inteligencia artificial transforma texto en números y organiza ideas parecidas cerca unas de otras.",
+        "fr": "Comprenez comment l'intelligence artificielle transforme le texte en nombres et place les idées proches les unes à côté des autres.",
+        "it": "Capisci come l'intelligenza artificiale trasforma il testo in numeri e sistema idee simili vicine tra loro."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Se redes neurais só sabem lidar com números, como elas conseguem entender nossas mensagens escritas? O primeiro passo é transformar cada palavra, ou pedacinho de palavra, em um código formado por uma lista de números."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mas esses números não são escolhidos ao acaso como a senha de um cadeado. Durante o treinamento, lendo quantidades imensas de textos, a rede aprende a dar números parecidos para palavras que costumam aparecer em situações parecidas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagine um grande mapa de significados. Nesse mapa imaginário, palavras como gato e cachorro ficam bem perto uma da outra, porque ambas são animais de estimação. Já palavras como mesa e bicicleta ficam em bairros bem diferentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Graças a esse mapa numérico, a máquina consegue perceber relações surpreendentes entre ideias, como comparar rei com rainha da mesma forma que compara homem com mulher. O significado vira posição e distância entre números."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, assista aos capítulos de 24:56 a 28:37 (Palavras viram números e O mapa dos significados)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Quando você conversa com uma IA, ela não lê letras do mesmo jeito que nós. Ela navega por um mapa de números onde palavras com sentidos próximos moram na mesma vizinhança."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "If neural networks only know how to work with numbers, how can they understand our written messages? The first step is turning each word, or small piece of a word, into a code made of a list of numbers."
+          },
+          {
+            "type": "paragraph",
+            "text": "Those numbers are not picked randomly like a lock combination. During training, by reading huge amounts of text, the network learns to assign similar numbers to words that usually appear in similar situations."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagine a giant map of meanings. On that imaginary map, words like cat and dog sit very close together because both are pets. Words like table and bicycle live in very different neighborhoods."
+          },
+          {
+            "type": "paragraph",
+            "text": "Thanks to this numeric map, the machine can notice surprising relationships between ideas, like comparing king to queen the same way it compares man to woman. Meaning becomes position and distance between numbers."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, watch the chapters from 24:56 to 28:37 (Words become numbers and The map of meanings)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "When you chat with an AI, it does not read letters the same way we do. It navigates a map of numbers where words with close meanings live in the same neighborhood."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Si las redes neuronales solo saben trabajar con números, ¿cómo logran entender nuestros mensajes escritos? El primer paso es convertir cada palabra, o pedacito de palabra, en un código formado por una lista de números."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pero esos números no se eligen al azar como la clave de un candado. Durante el entrenamiento, leyendo cantidades inmensas de textos, la red aprende a dar números parecidos a palabras que suelen aparecer en situaciones parecidas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imagina un gran mapa de significados. En ese mapa imaginario, palabras como gato y perro están muy cerca una de otra, porque ambos son mascotas. En cambio, palabras como mesa y bicicleta viven en barrios muy distintos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gracias a ese mapa numérico, la máquina logra percibir relaciones sorprendentes entre ideas, como comparar rey con reina de la misma forma que compara hombre con mujer. El significado se vuelve posición y distancia entre números."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, mira los capítulos de 24:56 a 28:37 (Las palabras se vuelven números y El mapa de significados)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Cuando conversas con una IA, no lee letras igual que nosotros. Navega por un mapa de números donde las palabras con sentidos cercanos viven en el mismo vecindario."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Si les réseaux de neurones ne savent manipuler que des nombres, comment arrivent-ils à comprendre nos messages écrits ? La première étape consiste à transformer chaque mot, ou petit morceau de mot, en un code formé d'une liste de nombres."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mais ces nombres ne sont pas choisis au hasard comme le code d'un cadenas. Pendant l'entraînement, en lisant d'immenses quantités de textes, le réseau apprend à attribuer des nombres proches à des mots qui apparaissent souvent dans des situations similaires."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imaginez une grande carte des sens. Sur cette carte imaginaire, des mots comme chat et chien sont très proches l'un de l'autre, car tous deux sont des animaux de compagnie. Des mots comme table et vélo habitent des quartiers très différents."
+          },
+          {
+            "type": "paragraph",
+            "text": "Grâce à cette carte numérique, la machine repère des relations étonnantes entre les idées, comme comparer roi à reine de la même manière qu'homme à femme. Le sens devient une position et une distance entre des nombres."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, regardez les chapitres de 24:56 à 28:37 (Les mots deviennent des nombres et La carte des sens)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Quand vous discutez avec une IA, elle ne lit pas des lettres comme nous. Elle navigue sur une carte de nombres où les mots aux sens proches vivent dans le même quartier."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Se le reti neurali sanno lavorare solo con i numeri, come riescono a capire i nostri messaggi scritti? Il primo passo è trasformare ogni parola, o pezzetto di parola, in un codice formato da una lista di numeri."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ma questi numeri non sono scelti a caso come la combinazione di un lucchetto. Durante l'addestramento, leggendo enormi quantità di testi, la rete impara a dare numeri simili a parole che compaiono spesso in situazioni simili."
+          },
+          {
+            "type": "paragraph",
+            "text": "Immagina una grande mappa dei significati. Su questa mappa immaginaria, parole come gatto e cane stanno molto vicine perché entrambi sono animali domestici. Parole come tavolo e bicicletta vivono invece in quartieri molto diversi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Grazie a questa mappa numerica, la macchina riesce a cogliere relazioni sorprendenti tra le idee, come confrontare re con regina nello stesso modo in cui confronta uomo con donna. Il significato diventa posizione e distanza tra numeri."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, guarda i capitoli da 24:56 a 28:37 (Le parole diventano numeri e La mappa dei significati)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Quando parli con un'IA, non legge le lettere come facciamo noi. Naviga su una mappa di numeri dove le parole dai significati vicini abitano nello stesso quartiere."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "No mapa dos significados criado pela inteligência artificial, o que indica que duas palavras têm sentidos ou usos parecidos?",
+          "en": "On the map of meanings created by artificial intelligence, what shows that two words have similar meanings or uses?",
+          "es": "En el mapa de significados creado por la inteligencia artificial, ¿qué indica que dos palabras tienen sentidos o usos parecidos?",
+          "fr": "Sur la carte des sens créée par l'intelligence artificielle, qu'est-ce qui indique que deux mots ont des sens ou des usages proches ?",
+          "it": "Sulla mappa dei significati creata dall'intelligenza artificiale, cosa indica che due parole hanno significati o usi simili?"
+        },
+        "options": {
+          "pt": [
+            "Elas ficam posicionadas próximas uma da outra na forma de números",
+            "Elas começam com a mesma letra do alfabeto",
+            "Elas possuem exatamente a mesma quantidade de vogais",
+            "Elas sempre aparecem no fim de todos os parágrafos"
+          ],
+          "en": [
+            "They are placed close to each other in numeric form",
+            "They start with the same letter of the alphabet",
+            "They have the exact same number of vowels",
+            "They always appear at the end of every paragraph"
+          ],
+          "es": [
+            "Están ubicadas cerca una de la otra en forma de números",
+            "Empiezan con la misma letra del alfabeto",
+            "Tienen exactamente la misma cantidad de vocales",
+            "Siempre aparecen al final de todos los párrafos"
+          ],
+          "fr": [
+            "Elles sont placées près l'une de l'autre sous forme de nombres",
+            "Elles commencent par la même lettre de l'alphabet",
+            "Elles ont exactement le même nombre de voyelles",
+            "Elles apparaissent toujours à la fin de chaque paragraphe"
+          ],
+          "it": [
+            "Sono posizionate vicine l'una all'altra sotto forma di numeri",
+            "Iniziano con la stessa lettera dell'alfabeto",
+            "Hanno esattamente lo stesso numero di vocali",
+            "Compaiono sempre alla fine di ogni paragrafo"
+          ]
+        },
+        "correctAnswerIndex": 0,
+        "explanation": {
+          "pt": "A IA coloca perto uma da outra as palavras que costumam ser usadas em contextos semelhantes, permitindo que ela reconheça relações de significado através da matemática.",
+          "en": "AI places words that are used in similar contexts close together, letting it recognize relationships of meaning through math.",
+          "es": "La IA coloca cerca unas de otras las palabras que suelen usarse en contextos semejantes, lo que le permite reconocer relaciones de significado mediante matemáticas.",
+          "fr": "L'IA place proches les uns des autres les mots souvent utilisés dans des contextes similaires, ce qui lui permet de reconnaître des liens de sens grâce aux mathématiques.",
+          "it": "L'IA mette vicine le parole che vengono spesso usate in contesti simili, permettendole di riconoscere relazioni di significato tramite la matematica."
+        }
+      },
+      "order": 7
+    },
+    {
+      "id": "aula_8",
+      "title": {
+        "pt": "8. Completar frases e a mesma palavra com dois sentidos",
+        "en": "8. Completing sentences and the same word with two meanings",
+        "es": "8. Completar frases y la misma palabra con dos sentidos",
+        "fr": "8. Compléter des phrases et le même mot avec deux sens",
+        "it": "8. Completare le frasi e la stessa parola con due significati"
+      },
+      "summary": {
+        "pt": "Descubra como a IA prevê a próxima palavra e usa o contexto da frase para saber qual sentido cada palavra tem naquele momento.",
+        "en": "Discover how AI predicts the next word and uses the context of the sentence to tell which meaning each word has in that moment.",
+        "es": "Descubre cómo la IA predice la siguiente palabra y usa el contexto de la frase para saber qué sentido tiene cada palabra en ese momento.",
+        "fr": "Découvrez comment l'IA prédit le mot suivant et utilise le contexte de la phrase pour savoir quel sens chaque mot prend à ce moment précis.",
+        "it": "Scopri come l'IA prevede la parola successiva e usa il contesto della frase per capire quale significato ha ogni parola in quel momento."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Pense na frase: o céu está azul e as nuvens são... Seu cérebro completa quase sem esforço com a palavra brancas. Os modelos modernos de linguagem foram treinados exatamente nesse jogo gigante de completar frases."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mas a língua humana tem uma pegadinha: a mesma palavra pode significar coisas totalmente diferentes dependendo do assunto. Pense na palavra banco. Ela pode ser o lugar onde você senta na praça ou o lugar onde você guarda dinheiro."
+          },
+          {
+            "type": "paragraph",
+            "text": "Para não se confundir, a inteligência artificial usa um truque chamado atenção. Antes de decidir o sentido de uma palavra, ela olha para todas as palavras vizinhas na frase e presta mais atenção naquelas que dão pistas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Se a frase fala em sentar, praça e madeira, a IA entende que banco é um assento. Se a frase fala em conta, cartão e depósito, ela puxa o sentido financeiro. Olhar o contexto inteiro é o que faz o texto fazer sentido."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, veja os trechos de 28:37 a 33:09 (Completando a frase e A mesma palavra, dois sentidos)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "É por isso que dar mais contexto quando você faz uma pergunta para uma IA ajuda tanto: quanto mais pistas claras houver na frase, melhor ela consegue focar a atenção no sentido certo."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Think of the sentence: the sky is blue and the clouds are... Your brain completes it almost effortlessly with the word white. Modern language models were trained on that exact giant game of completing sentences."
+          },
+          {
+            "type": "paragraph",
+            "text": "Human language has a catch, though: the same word can mean completely different things depending on the topic. Think of the word bank. It can be the place where you keep money or the side of a river."
+          },
+          {
+            "type": "paragraph",
+            "text": "To avoid getting confused, artificial intelligence uses a trick called attention. Before deciding what a word means, it looks at all the neighboring words in the sentence and pays more attention to the ones that give clues."
+          },
+          {
+            "type": "paragraph",
+            "text": "If the sentence mentions water, trees, and fishing, AI understands bank as a riverbank. If the sentence mentions account, card, and deposit, it picks the financial meaning. Looking at the full context is what makes the text make sense."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, watch the sections from 28:37 to 33:09 (Completing the sentence and The same word, two meanings)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "That is why giving more context when asking an AI a question helps so much: the clearer the clues in your sentence, the better it can focus attention on the right meaning."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Piensa en la frase: el cielo es azul y las nubes son... Tu cerebro la completa casi sin esfuerzo con la palabra blancas. Los modelos modernos de lenguaje fueron entrenados exactamente en ese juego gigante de completar frases."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pero el idioma humano tiene una trampa: la misma palabra puede significar cosas totalmente distintas según el tema. Piensa en la palabra banco. Puede ser el lugar donde te sientas en la plaza o el lugar donde guardas dinero."
+          },
+          {
+            "type": "paragraph",
+            "text": "Para no confundirse, la inteligencia artificial usa un truco llamado atención. Antes de decidir el sentido de una palabra, mira todas las palabras vecinas en la frase y presta más atención a las que dan pistas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si la frase habla de sentarse, plaza y madera, la IA entiende que banco es un asiento. Si la frase habla de cuenta, tarjeta y depósito, toma el sentido financiero. Mirar todo el contexto es lo que hace que el texto tenga sentido."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, mira los tramos de 28:37 a 33:09 (Completando la frase y La misma palabra, dos sentidos)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Por eso dar más contexto al hacer una pregunta a una IA ayuda tanto: cuantas más pistas claras haya en la frase, mejor podrá enfocar la atención en el sentido correcto."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Pensez à la phrase : le ciel est bleu et les nuages sont... Votre cerveau la complète presque sans effort avec le mot blancs. Les modèles modernes de langage ont été entraînés exactement sur ce jeu géant consistant à compléter des phrases."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mais la langue humaine cache un piège : le même mot peut vouloir dire des choses totalement différentes selon le sujet. Pensez au mot banc. Il peut désigner l'endroit où l'on s'assoit dans un parc ou un banc de poissons dans la mer."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pour ne pas se tromper, l'intelligence artificielle utilise une astuce appelée attention. Avant de décider du sens d'un mot, elle regarde tous les mots voisins dans la phrase et porte davantage d'attention à ceux qui donnent des indices."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si la phrase parle de parc, de bois et de repos, l'IA comprend que banc est un siège. Si elle parle de mer, de nage et de poissons, elle choisit l'autre sens. Observer tout le contexte est ce qui rend le texte cohérent."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, regardez les passages de 28:37 à 33:09 (Compléter la phrase et Le même mot, deux sens)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "C'est pourquoi donner plus de contexte quand vous posez une question à une IA aide autant : plus les indices sont clairs dans la phrase, mieux elle concentre son attention sur le bon sens."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Pensa alla frase: il cielo è azzurro e le nuvole sono... Il tuo cervello la completa quasi senza sforzo con la parola bianche. I moderni modelli linguistici sono stati addestrati esattamente in questo gigantesco gioco di completare le frasi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ma il linguaggio umano nasconde un tranello: la stessa parola può significare cose completamente diverse a seconda dell'argomento. Pensa alla parola pesca. Può essere il frutto dolce o l'attività di catturare i pesci."
+          },
+          {
+            "type": "paragraph",
+            "text": "Per non confondersi, l'intelligenza artificiale usa un trucco chiamato attenzione. Prima di decidere il significato di una parola, guarda tutte le parole vicine nella frase e presta più attenzione a quelle che danno indizi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Se la frase parla di sapore, succo e albero, l'IA capisce che pesca è il frutto. Se parla di mare, canna e lago, sceglie l'attività. Guardare l'intero contesto è ciò che dà senso al testo."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, guarda le parti da 28:37 a 33:09 (Completare la frase e La stessa parola, due significati)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Ecco perché dare più contesto quando fai una domanda a un'IA aiuta moltissimo: più indizi chiari ci sono nella frase, meglio riuscirà a concentrare l'attenzione sul significato giusto."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "Como a inteligência artificial consegue entender se a palavra banco significa um assento ou uma instituição financeira?",
+          "en": "How does artificial intelligence figure out which meaning a word with two meanings has in a sentence?",
+          "es": "¿Cómo logra la inteligencia artificial entender si la palabra banco significa un asiento o una institución financiera?",
+          "fr": "Comment l'intelligence artificielle parvient-elle à comprendre le bon sens d'un mot qui a deux significations ?",
+          "it": "Come riesce l'intelligenza artificiale a capire quale significato ha una parola che ne possiede due?"
+        },
+        "options": {
+          "pt": [
+            "Escolhendo sempre o primeiro significado que aparece no dicionário",
+            "Olhando para as outras palavras da frase e prestando atenção no contexto",
+            "Contando quantos pontos finais existem no texto inteiro",
+            "Ignorando totalmente as palavras vizinhas para evitar confusão"
+          ],
+          "en": [
+            "By always choosing the very first definition in the dictionary",
+            "By looking at the other words in the sentence and paying attention to context",
+            "By counting how many periods exist in the entire text",
+            "By completely ignoring neighboring words to avoid confusion"
+          ],
+          "es": [
+            "Eligiendo siempre el primer significado que aparece en el diccionario",
+            "Mirando las demás palabras de la frase y prestando atención al contexto",
+            "Contando cuántos puntos finales hay en todo el texto",
+            "Ignorando totalmente las palabras vecinas para evitar confusión"
+          ],
+          "fr": [
+            "En choisissant toujours la première définition du dictionnaire",
+            "En regardant les autres mots de la phrase et en prêtant attention au contexte",
+            "En comptant combien de points existent dans tout le texte",
+            "En ignorant totalement les mots voisins pour éviter toute confusion"
+          ],
+          "it": [
+            "Scegliendo sempre il primo significato che compare nel dizionario",
+            "Guardando le altre parole della frase e prestando attenzione al contesto",
+            "Contando quanti punti fermi esistono in tutto il testo",
+            "Ignorando totalmente le parole vicine per evitare confusione"
+          ]
+        },
+        "correctAnswerIndex": 1,
+        "explanation": {
+          "pt": "Com o mecanismo de atenção, a IA compara a palavra com as outras ao redor dela para descobrir o contexto e ajustar o seu significado antes de continuar.",
+          "en": "With the attention mechanism, AI compares the word against the others around it to uncover the context and adjust its meaning before continuing.",
+          "es": "Con el mecanismo de atención, la IA compara la palabra con las que la rodean para descubrir el contexto y ajustar su significado antes de continuar.",
+          "fr": "Grâce au mécanisme d'attention, l'IA compare le mot aux autres autour de lui pour découvrir le contexte et ajuster son sens avant de continuer.",
+          "it": "Con il meccanismo di attenzione, l'IA confronta la parola con quelle vicine per scoprire il contesto e adattarne il significato prima di continuare."
+        }
+      },
+      "order": 8
+    },
+    {
+      "id": "aula_9",
+      "title": {
+        "pt": "9. A máquina escreve e por que usamos placas de vídeo",
+        "en": "9. The machine writes and why we use video cards",
+        "es": "9. La máquina escribe y por qué usamos tarjetas gráficas",
+        "fr": "9. La machine écrit et pourquoi nous utilisons des cartes graphiques",
+        "it": "9. La macchina scrive e perché usiamo le schede video"
+      },
+      "summary": {
+        "pt": "Veja como a IA cria textos inteiros palavra por palavra e entenda por que as placas de vídeo são tão importantes para rodar tudo isso.",
+        "en": "See how AI writes whole texts word by word and understand why video cards are so important for running all of this.",
+        "es": "Mira cómo la IA crea textos enteros palabra por palabra y entiende por qué las tarjetas gráficas son tan importantes para ejecutar todo esto.",
+        "fr": "Voyez comment l'IA crée des textes entiers mot par mot et comprenez pourquoi les cartes graphiques sont si importantes pour tout faire tourner.",
+        "it": "Scopri come l'IA crea interi testi parola per parola e capisci perché le schede video sono così importanti per far girare tutto questo."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Quando você pede uma explicação ou uma história para uma inteligência artificial, ela não escreve o texto inteiro de uma vez só. Ela calcula qual é a próxima palavra mais provável, escolhe uma entre as boas candidatas, adiciona no final e repete o processo até concluir a resposta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Por incluir um pequeno toque de variedade na escolha entre as palavras mais prováveis, a IA não precisa repetir sempre a mesmíssima frase engessada. Isso explica por que fazer a mesma pergunta duas vezes pode gerar textos parecidos, porém escritos com jeitos diferentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Agora imagine quantas contas simples precisam acontecer para fazer isso em bilhões de conexões ao mesmo tempo. Um processador comum de computador é ótimo para resolver poucas tarefas complicadas em sequência, uma atrás da outra."
+          },
+          {
+            "type": "paragraph",
+            "text": "Já uma placa de vídeo, feita originalmente para desenhar cada pontinho colorido de um jogo na tela ao mesmo tempo, possui milhares de pequenos núcleos capazes de fazer milhares de contas simples em paralelo. Como uma rede neural é feita justamente de montanhas de multiplicações simples, as placas de vídeo se tornaram o motor perfeito para a inteligência artificial."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, acompanhe os capítulos de 33:09 a 37:44 (A máquina escreve e Por que placas de vídeo)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Uma boa analogia: o processador comum é como um chef especialista cozinhando um prato complexo por vez. A placa de vídeo é como uma equipe gigante de auxiliares picando milhares de legumes ao mesmo tempo."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "When you ask an artificial intelligence for an explanation or a story, it does not write the whole text at once. It calculates the most likely next word, picks one from the strong candidates, adds it to the end, and repeats until the answer is finished."
+          },
+          {
+            "type": "paragraph",
+            "text": "By adding a tiny touch of variety when choosing among the top likely words, AI does not need to repeat the exact same stiff sentence every time. That explains why asking the same question twice can produce similar answers written in different ways."
+          },
+          {
+            "type": "paragraph",
+            "text": "Now imagine how many simple calculations must happen to do this across billions of connections at once. A regular computer processor is great at solving a few complex tasks in sequence, one right after the other."
+          },
+          {
+            "type": "paragraph",
+            "text": "A video card, originally built to draw every tiny colored dot of a game on the screen at the same time, has thousands of small cores able to perform thousands of simple calculations in parallel. Because a neural network is made of mountains of simple multiplications, video cards became the perfect engine for AI."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, follow the chapters from 33:09 to 37:44 (The machine writes and Why video cards)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "A good analogy: a regular processor is like a specialist chef cooking one complex dish at a time. A video card is like a huge team of kitchen helpers chopping thousands of vegetables all at once."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Cuando pides una explicación o una historia a una inteligencia artificial, no escribe todo el texto de una sola vez. Calcula cuál es la siguiente palabra más probable, elige una entre las buenas candidatas, la añade al final y repite el proceso hasta concluir la respuesta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Al incluir un pequeño toque de variedad al elegir entre las palabras más probables, la IA no necesita repetir siempre la mismísima frase rígida. Eso explica por qué hacer la misma pregunta dos veces puede generar textos parecidos escritos de formas diferentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ahora imagina cuántas cuentas simples deben ocurrir para hacer esto en miles de millones de conexiones al mismo tiempo. Un procesador común de computadora es excelente para resolver pocas tareas complicadas en secuencia, una detrás de otra."
+          },
+          {
+            "type": "paragraph",
+            "text": "En cambio, una tarjeta gráfica, hecha originalmente para dibujar cada puntito de color de un juego en pantalla al mismo tiempo, tiene miles de pequeños núcleos capaces de hacer miles de cálculos simples en paralelo. Como una red neuronal está hecha justo de montañas de multiplicaciones simples, las tarjetas gráficas se volvieron el motor perfecto para la inteligencia artificial."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, sigue los capítulos de 33:09 a 37:44 (La máquina escribe y Por qué tarjetas gráficas)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Una buena analogía: el procesador común es como un chef especialista cocinando un plato complejo a la vez. La tarjeta gráfica es como un equipo gigante de ayudantes picando miles de verduras al mismo tiempo."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Quand vous demandez une explication ou une histoire à une intelligence artificielle, elle n'écrit pas tout le texte d'un seul coup. Elle calcule le mot suivant le plus probable, en choisit un parmi les bons candidats, l'ajoute à la fin et répète l'opération jusqu'à terminer la réponse."
+          },
+          {
+            "type": "paragraph",
+            "text": "En ajoutant une légère dose de variété parmi les mots les plus probables, l'IA n'a pas besoin de répéter toujours la même phrase figée. Cela explique pourquoi poser deux fois la même question peut donner des textes proches mais écrits différemment."
+          },
+          {
+            "type": "paragraph",
+            "text": "Imaginez maintenant combien de calculs simples doivent se produire sur des milliards de connexions en même temps. Un processeur d'ordinateur classique excelle pour résoudre quelques tâches complexes à la suite, l'une après l'autre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Une carte graphique, conçue à l'origine pour dessiner chaque petit point coloré d'un jeu à l'écran en même temps, possède des milliers de petits cœurs capables de faire des milliers de calculs simples en parallèle. Comme un réseau de neurones repose justement sur des montagnes de multiplications simples, les cartes graphiques sont devenues le moteur idéal pour l'intelligence artificielle."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, suivez les chapitres de 33:09 à 37:44 (La machine écrit et Pourquoi des cartes graphiques)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Une bonne analogie : le processeur classique est comme un grand chef préparant un plat complexe à la fois. La carte graphique est comme une immense brigade de commis qui coupent des milliers de légumes en même temps."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Quando chiedi una spiegazione o una storia a un'intelligenza artificiale, non scrive tutto il testo in una volta sola. Calcola qual è la parola successiva più probabile, ne sceglie una tra le buone candidate, la aggiunge alla fine e ripete il processo fino a completare la risposta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Includendo un piccolo tocco di varietà tra le parole più probabili, l'IA non deve ripetere sempre la stessa frase rigida. Questo spiega perché fare la stessa domanda due volte può produrre testi simili scritti però in modo diverso."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ora immagina quanti calcoli semplici servono per farlo su miliardi di connessioni contemporaneamente. Un processore comune è ottimo per risolvere pochi compiti complicati in sequenza, uno dopo l'altro."
+          },
+          {
+            "type": "paragraph",
+            "text": "Una scheda video, creata originariamente per disegnare ogni puntino colorato di un gioco sullo schermo nello stesso istante, possiede migliaia di piccoli nuclei capaci di fare migliaia di calcoli semplici in parallelo. Poiché una rete neurale è fatta proprio di montagne di moltiplicazioni semplici, le schede video sono diventate il motore perfetto per l'intelligenza artificiale."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, segui i capitoli da 33:09 a 37:44 (La macchina scrive e Perché le schede video)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Una buona analogia: il processore comune è come uno chef specializzato che prepara un piatto complesso alla volta. La scheda video è come una grande squadra di aiutanti che tagliano migliaia di verdure contemporaneamente."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "Por que as placas de vídeo se tornaram tão importantes para treinar e rodar inteligências artificiais?",
+          "en": "Why did video cards become so important for training and running artificial intelligence?",
+          "es": "¿Por qué las tarjetas gráficas se volvieron tan importantes para entrenar y ejecutar inteligencias artificiales?",
+          "fr": "Pourquoi les cartes graphiques sont-elles devenues si importantes pour entraîner et exécuter des intelligences artificielles ?",
+          "it": "Perché le schede video sono diventate così importanti per addestrare ed eseguire l'intelligenza artificiale?"
+        },
+        "options": {
+          "pt": [
+            "Porque a inteligência artificial precisa sempre mostrar gráficos em 3D na tela",
+            "Porque elas funcionam sem precisar de nenhuma eletricidade",
+            "Porque só elas conseguem armazenar arquivos de texto no computador",
+            "Porque elas fazem milhares de contas simples ao mesmo tempo em paralelo"
+          ],
+          "en": [
+            "Because artificial intelligence always needs to show 3D graphics on screen",
+            "Because they work without needing any electricity at all",
+            "Because only they can store text files on a computer",
+            "Because they perform thousands of simple calculations at the same time in parallel"
+          ],
+          "es": [
+            "Porque la inteligencia artificial siempre necesita mostrar gráficos en 3D en pantalla",
+            "Porque funcionan sin necesitar ningún tipo de electricidad",
+            "Porque solo ellas pueden guardar archivos de texto en la computadora",
+            "Porque realizan miles de cálculos simples al mismo tiempo en paralelo"
+          ],
+          "fr": [
+            "Parce que l'intelligence artificielle doit toujours afficher des graphismes 3D à l'écran",
+            "Parce qu'elles fonctionnent sans avoir besoin d'électricité",
+            "Parce qu'elles sont les seules à pouvoir stocker des fichiers texte",
+            "Parce qu'elles exécutent des milliers de calculs simples en même temps en parallèle"
+          ],
+          "it": [
+            "Perché l'intelligenza artificiale deve sempre mostrare grafica 3D sullo schermo",
+            "Perché funzionano senza bisogno di elettricità",
+            "Perché solo loro riescono a salvare file di testo sul computer",
+            "Perché eseguono migliaia di calcoli semplici contemporaneamente in parallelo"
+          ]
+        },
+        "correctAnswerIndex": 3,
+        "explanation": {
+          "pt": "As redes neurais exigem uma quantidade enorme de contas matemáticas simples feitas ao mesmo tempo, e as placas de vídeo são especializadas justamente nesse trabalho paralelo.",
+          "en": "Neural networks require a massive amount of simple math done at the same time, and video cards are built specifically for that parallel work.",
+          "es": "Las redes neuronales exigen una cantidad enorme de cálculos matemáticos simples hechos al mismo tiempo, y las tarjetas gráficas están especializadas justo en ese trabajo paralelo.",
+          "fr": "Les réseaux de neurones exigent une quantité énorme de calculs simples réalisés simultanément, et les cartes graphiques sont spécialisées précisément dans ce travail parallèle.",
+          "it": "Le reti neurali richiedono una quantità enorme di calcoli semplici eseguiti allo stesso momento, e le schede video sono specializzate proprio in questo lavoro parallelo."
+        }
+      },
+      "order": 9
+    },
+    {
+      "id": "aula_10",
+      "title": {
+        "pt": "10. Cérebro contra máquina: a máquina pensa de verdade?",
+        "en": "10. Brain versus machine: does the machine really think?",
+        "es": "10. Cerebro contra máquina: ¿la máquina piensa de verdad?",
+        "fr": "10. Cerveau contre machine : la machine pense-t-elle vraiment ?",
+        "it": "10. Cervello contro macchina: la macchina pensa davvero?"
+      },
+      "summary": {
+        "pt": "Compare as diferenças reais entre o cérebro humano e a IA moderna e reflita sobre o que a máquina realmente faz quando responde.",
+        "en": "Compare the real differences between the human brain and modern AI and reflect on what the machine actually does when it answers.",
+        "es": "Compara las diferencias reales entre el cerebro humano y la IA moderna y reflexiona sobre lo que realmente hace la máquina al responder.",
+        "fr": "Comparez les vraies différences entre le cerveau humain et l'IA moderne et réfléchissez à ce que fait réellement la machine lorsqu'elle répond.",
+        "it": "Confronta le differenze reali tra il cervello umano e l'IA moderna e rifletti su ciò che la macchina fa davvero quando risponde."
+      },
+      "richContent": {
+        "pt": [
+          {
+            "type": "paragraph",
+            "text": "Depois de enxergar cada peça por dentro, fica mais fácil comparar o cérebro humano com a inteligência artificial. Os dois usam redes conectadas para encontrar padrões, mas funcionam de maneiras muito diferentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "O cérebro humano gasta pouquíssima energia, aprende coisas novas com poucos exemplos e carrega sensações, emoções, corpo e vivência no mundo real. Uma criança aprende o que é um cachorro depois de ver apenas alguns deles."
+          },
+          {
+            "type": "paragraph",
+            "text": "A inteligência artificial moderna precisa de quantidades colossais de dados e energia elétrica para treinar. Em compensação, depois de treinada, ela consegue processar textos e padrões em uma velocidade muito maior que qualquer ser humano."
+          },
+          {
+            "type": "paragraph",
+            "text": "Então, afinal, a máquina pensa? Se pensar significar ter consciência, sentimentos e entender o mundo por experiência própria, a resposta é não. O que ela faz é combinar matemática simples, contexto e estatística em uma escala gigantesca para prever respostas úteis. E é justamente isso que torna tudo tão fascinante: não é mágica, I.A é isso."
+          },
+          {
+            "type": "paragraph",
+            "text": "No vídeo abaixo, assista aos capítulos finais de 37:44 até o encerramento (Cérebro contra máquina e A máquina pensa?)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Use a inteligência artificial com olhar atento: ela é uma excelente ferramenta de apoio para estudar, escrever e explorar ideias, mas não sente, não tem bom senso humano e ainda pode cometer erros convincentes."
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "After seeing each piece from the inside, it becomes easier to compare the human brain with artificial intelligence. Both use connected networks to find patterns, yet they work in very different ways."
+          },
+          {
+            "type": "paragraph",
+            "text": "The human brain uses very little energy, learns new things from just a few examples, and carries feelings, emotions, a body, and lived experience in the real world. A child learns what a dog is after seeing only a few of them."
+          },
+          {
+            "type": "paragraph",
+            "text": "Modern artificial intelligence needs colossal amounts of data and electric power to train. In return, once trained, it can process text and patterns far faster than any human being."
+          },
+          {
+            "type": "paragraph",
+            "text": "So, in the end, does the machine think? If thinking means having consciousness, feelings, and understanding the world through lived experience, the answer is no. What it does is combine simple math, context, and statistics on a giant scale to predict useful answers. And that is exactly what makes it so fascinating: it is not magic, A.I. is just that."
+          },
+          {
+            "type": "paragraph",
+            "text": "In the video below, watch the final chapters from 37:44 to the end (Brain versus machine and Does a machine think?)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Use artificial intelligence with a careful eye: it is a great tool to help you study, write, and explore ideas, yet it has no feelings, no human common sense, and can still make convincing mistakes."
+          }
+        ],
+        "es": [
+          {
+            "type": "paragraph",
+            "text": "Después de ver cada pieza por dentro, resulta más fácil comparar el cerebro humano con la inteligencia artificial. Ambos usan redes conectadas para encontrar patrones, pero funcionan de maneras muy distintas."
+          },
+          {
+            "type": "paragraph",
+            "text": "El cerebro humano gasta poquísima energía, aprende cosas nuevas con pocos ejemplos y lleva sensaciones, emociones, cuerpo y vivencias del mundo real. Un niño aprende qué es un perro después de ver solo unos pocos."
+          },
+          {
+            "type": "paragraph",
+            "text": "La inteligencia artificial moderna necesita cantidades colosales de datos y energía eléctrica para entrenarse. A cambio, una vez entrenada, logra procesar textos y patrones a una velocidad mucho mayor que cualquier ser humano."
+          },
+          {
+            "type": "paragraph",
+            "text": "Entonces, al final, ¿la máquina piensa? Si pensar significa tener conciencia, sentimientos y entender el mundo por experiencia propia, la respuesta es no. Lo que hace es combinar matemáticas simples, contexto y estadística a una escala gigante para predecir respuestas útiles. Y eso es justo lo que lo hace tan fascinante: no es magia, I.A. es eso."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el video de abajo, mira los capítulos finales de 37:44 hasta el cierre (Cerebro contra máquina y ¿La máquina piensa?)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Usa la inteligencia artificial con mirada atenta: es una excelente herramienta de apoyo para estudiar, escribir y explorar ideas, pero no siente, no tiene sentido común humano y todavía puede cometer errores convincentes."
+          }
+        ],
+        "fr": [
+          {
+            "type": "paragraph",
+            "text": "Après avoir vu chaque pièce de l'intérieur, il devient plus simple de comparer le cerveau humain à l'intelligence artificielle. Les deux utilisent des réseaux connectés pour repérer des motifs, mais fonctionnent de façons très différentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le cerveau humain consomme très peu d'énergie, apprend de nouvelles choses à partir de quelques exemples seulement et porte des sensations, des émotions, un corps et un vécu réel. Un enfant apprend ce qu'est un chien après en avoir vu à peine quelques-uns."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'intelligence artificielle moderne a besoin de quantités colossales de données et d'électricité pour s'entraîner. En retour, une fois entraînée, elle traite des textes et des motifs bien plus vite que n'importe quel être humain."
+          },
+          {
+            "type": "paragraph",
+            "text": "Alors, au final, la machine pense-t-elle ? Si penser signifie avoir une conscience, des sentiments et comprendre le monde par sa propre expérience, la réponse est non. Elle combine des mathématiques simples, du contexte et des statistiques à une échelle gigantesque pour prédire des réponses utiles. Et c'est justement ce qui rend tout cela si fascinant : ce n'est pas de la magie, l'I.A., c'est ça."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dans la vidéo ci-dessous, regardez les derniers chapitres de 37:44 jusqu'à la fin (Cerveau contre machine et La machine pense-t-elle ?)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Utilisez l'intelligence artificielle avec discernement : c'est un excellent outil d'aide pour étudier, écrire et explorer des idées, mais elle ne ressent rien, n'a pas de bon sens humain et peut encore commettre des erreurs convaincantes."
+          }
+        ],
+        "it": [
+          {
+            "type": "paragraph",
+            "text": "Dopo aver visto ogni pezzo dall'interno, è più facile confrontare il cervello umano con l'intelligenza artificiale. Entrambi usano reti collegate per trovare schemi, ma funzionano in modi molto diversi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Il cervello umano consuma pochissima energia, impara cose nuove con pochi esempi e porta con sé sensazioni, emozioni, un corpo ed esperienza nel mondo reale. Un bambino impara cos'è un cane dopo averne visti appena alcuni."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'intelligenza artificiale moderna ha bisogno di quantità colossali di dati ed energia elettrica per addestrarsi. In cambio, una volta addestrata, riesce a elaborare testi e schemi molto più velocemente di qualsiasi essere umano."
+          },
+          {
+            "type": "paragraph",
+            "text": "Quindi, alla fine, la macchina pensa? Se pensare significa avere coscienza, sentimenti e capire il mondo per esperienza diretta, la risposta è no. Quello che fa è combinare matematica semplice, contesto e statistica su scala gigantesca per prevedere risposte utili. Ed è proprio questo a renderla così affascinante: non è magia, l'I.A. è tutto qui."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nel video qui sotto, guarda i capitoli finali da 37:44 fino alla chiusura (Cervello contro macchina e La macchina pensa?)."
+          },
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/watch?v=ExUM99KV4kE"
+          },
+          {
+            "type": "tip",
+            "text": "Usa l'intelligenza artificiale con attenzione: è un ottimo strumento di supporto per studiare, scrivere ed esplorare idee, ma non prova emozioni, non ha buon senso umano e può ancora commettere errori convincenti."
+          }
+        ]
+      },
+      "quiz": {
+        "question": {
+          "pt": "Qual é uma das principais diferenças entre o cérebro humano e uma inteligência artificial atual?",
+          "en": "What is one of the main differences between the human brain and modern artificial intelligence?",
+          "es": "¿Cuál es una de las principales diferencias entre el cerebro humano y una inteligencia artificial actual?",
+          "fr": "Quelle est l'une des principales différences entre le cerveau humain et une intelligence artificielle actuelle ?",
+          "it": "Qual è una delle principali differenze tra il cervello umano e l'intelligenza artificiale attuale?"
+        },
+        "options": {
+          "pt": [
+            "O cérebro humano precisa de mais eletricidade que um centro inteiro de servidores",
+            "A inteligência artificial já possui sentimentos e consciência como qualquer pessoa",
+            "O cérebro gasta pouca energia e aprende com poucos exemplos, enquanto a IA precisa de muitos dados",
+            "A inteligência artificial nunca comete erros porque entende o mundo real por experiência própria"
+          ],
+          "en": [
+            "The human brain needs more electricity than an entire data center",
+            "Artificial intelligence already has feelings and consciousness like a person",
+            "The brain uses little energy and learns from few examples, while AI needs vast data",
+            "Artificial intelligence never makes mistakes because it understands the real world directly"
+          ],
+          "es": [
+            "El cerebro humano necesita más electricidad que un centro entero de servidores",
+            "La inteligencia artificial ya posee sentimientos y conciencia como cualquier persona",
+            "El cerebro gasta poca energía y aprende con pocos ejemplos, mientras que la IA necesita muchos datos",
+            "La inteligencia artificial nunca comete errores porque entiende el mundo real por experiencia propia"
+          ],
+          "fr": [
+            "Le cerveau humain consomme plus d'électricité qu'un centre entier de serveurs",
+            "L'intelligence artificielle possède déjà des sentiments et une conscience comme une personne",
+            "Le cerveau dépense peu d'énergie et apprend avec peu d'exemples, tandis que l'IA exige beaucoup de données",
+            "L'intelligence artificielle ne fait jamais d'erreurs car elle comprend le monde réel par elle-même"
+          ],
+          "it": [
+            "Il cervello umano consuma più elettricità di un intero centro server",
+            "L'intelligenza artificiale ha già sentimenti e coscienza come qualsiasi persona",
+            "Il cervello usa poca energia e impara da pochi esempi, mentre l'IA richiede molti dati",
+            "L'intelligenza artificiale non sbaglia mai perché capisce il mondo reale per esperienza diretta"
+          ]
+        },
+        "correctAnswerIndex": 2,
+        "explanation": {
+          "pt": "O cérebro humano é extremamente econômico em energia e aprende rápido com poucas experiências. Já a IA atual depende de muitos dados e muita energia, sem ter consciência ou sentimentos.",
+          "en": "The human brain is remarkably energy-efficient and learns fast from few experiences. Today's AI relies on massive data and power, without consciousness or feelings.",
+          "es": "El cerebro humano es sumamente eficiente en energía y aprende rápido con pocas experiencias. La IA actual depende de muchos datos y energía, sin tener conciencia ni sentimientos.",
+          "fr": "Le cerveau humain est extrêmement économe en énergie et apprend vite à partir de peu d'expériences. L'IA actuelle dépend de nombreuses données et de beaucoup d'énergie, sans conscience ni sentiments.",
+          "it": "Il cervello umano è estremamente efficiente dal punto di vista energetico e impara in fretta da poche esperienze. L'IA attuale dipende da molti dati ed energia, senza coscienza né sentimenti."
+        }
+      },
+      "order": 10
+    }
+  ],
+  "supportedLanguages": [
+    "pt",
+    "en",
+    "es",
+    "fr",
+    "it"
+  ]
+}
